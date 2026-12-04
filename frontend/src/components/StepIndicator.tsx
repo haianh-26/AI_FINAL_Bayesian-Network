@@ -1,11 +1,15 @@
 import { Check } from "lucide-react";
+import type { TranslationKey } from "../i18n/en";
+import { useI18n } from "../i18n/I18nContext";
 
-const STEPS = ["Select symptoms", "Review", "Results"];
+const STEPS: TranslationKey[] = ["steps.select", "steps.review", "steps.results"];
 
 export function StepIndicator({ current }: { current: 0 | 1 | 2 }) {
+  const { t } = useI18n();
   return (
-    <ol aria-label="Assessment progress" className="mb-6 flex items-center gap-2 text-sm">
-      {STEPS.map((label, i) => {
+    <ol aria-label={t("steps.aria")} className="mb-6 flex items-center gap-2 text-sm">
+      {STEPS.map((key, i) => {
+        const label = t(key);
         const done = i < current;
         const active = i === current;
         return (

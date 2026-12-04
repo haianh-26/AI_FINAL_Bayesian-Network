@@ -6,6 +6,7 @@ import { StepIndicator } from "../components/StepIndicator";
 import { Button, Card, EmptyState, ErrorState, LoadingState, PageHeader } from "../components/ui";
 import { useAssessment } from "../context/AssessmentContext";
 import { useAsync } from "../hooks/useAsync";
+import { useI18n } from "../i18n/I18nContext";
 import { api } from "../services/api";
 import type { Symptom } from "../types/api";
 
@@ -15,6 +16,7 @@ export const MAX_SYMPTOMS = 50;
 export function SymptomCheckerPage() {
   const { data, error, loading, reload } = useAsync(() => api.symptoms(), []);
   const { selected, selectedIds, toggle, remove, clear } = useAssessment();
+  const { t, rich, symptomLabel, categoryName, errorMessage } = useI18n();
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("all");
   const [limitHit, setLimitHit] = useState(false);
@@ -23,19 +25,23 @@ export function SymptomCheckerPage() {
   const filtered = useMemo(() => {
     if (!data) return [];
     const q = query.trim().toLowerCase().replace(/_/g, " ");
+    // Matches the displayed (translated) label as well as the English label and id.
     return data.symptoms.filter(
       (s) =>
         (category === "all" || s.category_id === category) &&
-        (!q || s.label.toLowerCase().includes(q) || s.id.replace(/_/g, " ").includes(q)),
+        (!q ||
+          symptomLabel(s).toLowerCase().includes(q) ||
+          s.label.toLowerCase().includes(q) ||
+          s.id.replace(/_/g, " ").includes(q)),
     );
-  }, [data, query, category]);
+  }, [data, query, category, symptomLabel]);
 
   const grouped = useMemo(() => {
     const map = new Map<string, { name: string; items: Symptom[] }>();
-    for (const c of data?.categories ?? []) map.set(c.id, { name: c.name, items: [] });
+    for (const c of data?.categories ?? []) map.set(c.id, { name: categoryName(c.id, c.name), items: [] });
     for (const s of filtered) map.get(s.category_id)?.items.push(s);
     return [...map.entries()].filter(([, g]) => g.items.length > 0);
-  }, [data, filtered]);
+  }, [data, filtered, categoryName]);
 
   function onToggle(s: Symptom) {
     if (!selectedIds.has(s.id) && selected.length >= MAX_SYMPTOMS) {
@@ -49,16 +55,15 @@ export function SymptomCheckerPage() {
   return (
     <div>
       <StepIndicator current={0} />
-      <PageHeader eyebrow="Step 1" title="Select your symptoms">
-        Choose every symptom that is <strong>present</strong>. You don't need to mark symptoms you don't have — anything
-        you leave unselected is treated as <em>unknown</em>.
+      <PageHeader eyebrow={t("checker.eyebrow")} title={t("checker.title")}>
+        {rich("checker.intro")}
       </PageHeader>
 
       <div className="grid gap-6 lg:grid-cols-3">
         <div className="lg:col-span-2">
           <Card className="p-4 sm:p-5">
             <label htmlFor="symptom-search" className="sr-only">
-              Search symptoms
+              {t("checker.searchLabel")}
             </label>
             <div className="relative">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden="true" />
@@ -67,15 +72,15 @@ export function SymptomCheckerPage() {
                 type="search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search symptoms, e.g. fever, cough, rash…"
+                placeholder={t("checker.searchPlaceholder")}
                 className="w-full rounded-lg border border-slate-300 bg-white py-2.5 pl-9 pr-3 text-sm text-navy placeholder:text-slate-400 focus:border-teal-dark focus:outline-none"
                 maxLength={100}
               />
             </div>
 
             {data && (
-              <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filter by category">
-                {[{ id: "all", name: "All", count: data.total }, ...data.categories].map((c) => (
+              <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label={t("checker.filterLabel")}>
+                {[{ id: "all", name: t("checker.all"), count: data.total }, ...data.categories].map((c) => (
                   <button
                     key={c.id}
                     type="button"
@@ -87,24 +92,22 @@ export function SymptomCheckerPage() {
                         : "border-slate-300 bg-white text-slate-600 hover:border-navy hover:text-navy"
                     }`}
                   >
-                    {c.name} <span className="opacity-70">({c.count})</span>
+                    {c.id === "all" ? c.name : categoryName(c.id, c.name)} <span className="opacity-70">({c.count})</span>
                   </button>
                 ))}
               </div>
             )}
 
             <div className="mt-5">
-              {loading && <LoadingState label="Loading symptoms from the model…" />}
-              {error && <ErrorState message={error.message} onRetry={reload} />}
+              {loading && <LoadingState label={t("checker.loading")} />}
+              {error && <ErrorState message={errorMessage(error)} onRetry={reload} />}
               {data && filtered.length === 0 && (
-                <EmptyState title="No matching symptoms">
-                  No symptom supported by the model matches “{query}”. Try a different word or clear the filter.
-                </EmptyState>
+                <EmptyState title={t("checker.noMatchTitle")}>{t("checker.noMatchText", { query })}</EmptyState>
               )}
               {data && filtered.length > 0 && (
                 <div className="space-y-6">
                   <p className="text-xs text-slate-500" aria-live="polite">
-                    Showing {filtered.length} of {data.total} symptoms
+                    {t("checker.showing", { shown: filtered.length, total: data.total })}
                   </p>
                   {grouped.map(([id, g]) => (
                     <section key={id} aria-labelledby={`cat-${id}`}>
@@ -127,7 +130,7 @@ export function SymptomCheckerPage() {
                                   : "border-slate-200 bg-white text-slate-700 hover:border-slate-400"
                               }`}
                             >
-                              <span>{s.label}</span>
+                              <span>{symptomLabel(s)}</span>
                               <span
                                 className={`flex h-5 w-5 flex-none items-center justify-center rounded border ${
                                   on ? "border-teal bg-teal text-navy" : "border-slate-300"
@@ -148,36 +151,36 @@ export function SymptomCheckerPage() {
           </Card>
         </div>
 
-        <aside className="lg:col-span-1" aria-label="Your selection">
+        <aside className="lg:col-span-1" aria-label={t("checker.selectionAria")}>
           <Card className="p-5 lg:sticky lg:top-24">
             <div className="flex items-center justify-between">
-              <h2 className="font-semibold">Selected symptoms</h2>
+              <h2 className="font-semibold">{t("checker.selectedTitle")}</h2>
               <span
                 className="rounded-full bg-navy px-2.5 py-0.5 text-sm font-semibold text-white"
                 data-testid="selected-count"
-                aria-label={`${selected.length} selected`}
+                aria-label={t("checker.selectedCount", { count: selected.length })}
               >
                 {selected.length}
               </span>
             </div>
             <div className="mt-4">
               {selected.length === 0 ? (
-                <p className="text-sm text-slate-500">No symptoms selected yet. Select at least one to continue.</p>
+                <p className="text-sm text-slate-500">{t("checker.noneSelected")}</p>
               ) : (
                 <SelectedSymptomsList symptoms={selected} onRemove={remove} />
               )}
             </div>
             {limitHit && (
               <p role="alert" className="mt-3 text-sm text-red-700">
-                You can select up to {MAX_SYMPTOMS} symptoms.
+                {t("checker.limit", { max: MAX_SYMPTOMS })}
               </p>
             )}
             <div className="mt-5 flex flex-col gap-2">
               <Button onClick={() => navigate("/review")} disabled={selected.length === 0}>
-                Review symptoms <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                {t("checker.review")} <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Button>
               <Button variant="secondary" onClick={clear} disabled={selected.length === 0}>
-                <Trash2 className="h-4 w-4" aria-hidden="true" /> Clear all
+                <Trash2 className="h-4 w-4" aria-hidden="true" /> {t("checker.clearAll")}
               </Button>
             </div>
           </Card>
@@ -189,10 +192,10 @@ export function SymptomCheckerPage() {
         <div className="fixed inset-x-0 bottom-0 z-20 border-t border-slate-200 bg-white/95 px-4 py-3 shadow-[0_-2px_8px_rgba(16,43,70,0.08)] backdrop-blur lg:hidden">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-3">
             <span className="text-sm font-medium text-navy">
-              {selected.length} symptom{selected.length === 1 ? "" : "s"} selected
+              {t("common.symptomsSelected", { count: selected.length })}
             </span>
             <Button onClick={() => navigate("/review")} className="py-2">
-              Review <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              {t("checker.mobileReview")} <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Button>
           </div>
         </div>

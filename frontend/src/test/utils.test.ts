@@ -34,7 +34,7 @@ function axiosError(status: number | null, detail?: unknown): AxiosError {
 
 describe("toApiError", () => {
   it("reports an unreachable backend", () => {
-    expect(toApiError(axiosError(null)).message).toMatch(/Cannot reach the HealthCheck API/);
+    expect(toApiError(axiosError(null)).message).toMatch(/Cannot connect to HealthCheck/);
   });
   it("reads FastAPI validation errors", () => {
     const e = toApiError(axiosError(422, [{ msg: "Value error, Duplicate symptoms are not allowed: cough" }]));
@@ -45,7 +45,7 @@ describe("toApiError", () => {
     const e = toApiError(axiosError(422, { message: "Unknown symptom name(s).", unknown_symptoms: ["foo"] }));
     expect(e.message).toBe("Unknown symptom name(s). (foo)");
   });
-  it("explains a missing model", () => {
-    expect(toApiError(axiosError(503, { message: "not available" })).message).toMatch(/model is not available/);
+  it("explains an unavailable service", () => {
+    expect(toApiError(axiosError(503, { message: "not available" })).message).toMatch(/temporarily unavailable/);
   });
 });

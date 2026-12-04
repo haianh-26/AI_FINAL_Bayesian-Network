@@ -5,12 +5,15 @@ import { SelectedSymptomsList } from "../components/SelectedSymptomsList";
 import { StepIndicator } from "../components/StepIndicator";
 import { Button, ButtonLink, Card, EmptyState, ErrorState, PageHeader } from "../components/ui";
 import { useAssessment } from "../context/AssessmentContext";
-import { api, toApiError } from "../services/api";
+import { useI18n } from "../i18n/I18nContext";
+import { api, toApiError, type ApiError } from "../services/api";
 
 export function ReviewPage() {
   const { selected, remove, setResult } = useAssessment();
   const [submitting, setSubmitting] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  // Keep the error itself (not its text) so the message follows a language switch.
+  const [error, setError] = useState<ApiError | null>(null);
+  const { t, errorMessage } = useI18n();
   const navigate = useNavigate();
 
   async function submit() {
@@ -22,7 +25,7 @@ export function ReviewPage() {
       setResult(result);
       navigate("/results");
     } catch (e) {
-      setError(toApiError(e).message);
+      setError(toApiError(e));
     } finally {
       setSubmitting(false);
     }
@@ -31,15 +34,15 @@ export function ReviewPage() {
   return (
     <div>
       <StepIndicator current={1} />
-      <PageHeader eyebrow="Step 2" title="Review your symptoms">
-        Check the list below before running the Bayesian Network. You can remove symptoms or go back to add more.
+      <PageHeader eyebrow={t("review.eyebrow")} title={t("review.title")}>
+        {t("review.intro")}
       </PageHeader>
 
       {selected.length === 0 ? (
-        <EmptyState title="No symptoms selected">
-          <p>Select at least one symptom before requesting results.</p>
+        <EmptyState title={t("review.emptyTitle")}>
+          <p>{t("review.emptyText")}</p>
           <ButtonLink to="/check" className="mt-4">
-            <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Go to symptom selection
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" /> {t("review.goSelect")}
           </ButtonLink>
         </EmptyState>
       ) : (
@@ -47,10 +50,10 @@ export function ReviewPage() {
           <Card className="p-5 lg:col-span-2">
             <div className="flex items-center justify-between">
               <h2 className="font-semibold">
-                {selected.length} symptom{selected.length === 1 ? "" : "s"} selected
+                {t("common.symptomsSelected", { count: selected.length })}
               </h2>
               <ButtonLink to="/check" variant="ghost" className="px-2 py-1">
-                <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Add more
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" /> {t("review.addMore")}
               </ButtonLink>
             </div>
             <div className="mt-4">
@@ -58,44 +61,39 @@ export function ReviewPage() {
             </div>
             {error && (
               <div className="mt-5">
-                <ErrorState message={error} onRetry={submit} />
+                <ErrorState message={errorMessage(error)} onRetry={submit} />
               </div>
             )}
             <div className="mt-6 flex flex-wrap gap-3 border-t border-slate-100 pt-5">
               <Button onClick={submit} disabled={submitting} className="px-5">
                 {submitting ? (
                   <>
-                    <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> Running inference…
+                    <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> {t("review.submitting")}
                   </>
                 ) : (
                   <>
-                    <Sparkles className="h-4 w-4" aria-hidden="true" /> Confirm and get results
+                    <Sparkles className="h-4 w-4" aria-hidden="true" /> {t("review.submit")}
                   </>
                 )}
               </Button>
               <ButtonLink to="/check" variant="secondary">
-                Back to symptom list
+                {t("review.back")}
               </ButtonLink>
             </div>
           </Card>
 
           <Card className="h-fit border-teal/40 bg-teal-50 p-5">
             <h2 className="flex items-center gap-2 font-semibold">
-              <Info className="h-5 w-5 text-teal-dark" aria-hidden="true" /> How your answers are used
+              <Info className="h-5 w-5 text-teal-dark" aria-hidden="true" /> {t("review.howTitle")}
             </h2>
             <ul className="mt-3 space-y-3 text-sm text-slate-700">
               <li>
-                <strong className="text-navy">Selected symptoms = PRESENT.</strong> Each one is entered into the
-                Bayesian Network as observed evidence.
+                <strong className="text-navy">{t("review.how1Strong")}</strong> {t("review.how1")}
               </li>
               <li>
-                <strong className="text-navy">Unselected symptoms = UNKNOWN.</strong> They are <em>not</em> assumed to be
-                absent. The model sums over both possibilities (marginalisation).
+                <strong className="text-navy">{t("review.how2Strong")}</strong> {t("review.how2")}
               </li>
-              <li>
-                The result is the posterior probability <code className="rounded bg-white px-1">P(disease | symptoms)</code>{" "}
-                for each of the conditions in the training dataset.
-              </li>
+              <li>{t("review.how3")}</li>
             </ul>
           </Card>
         </div>

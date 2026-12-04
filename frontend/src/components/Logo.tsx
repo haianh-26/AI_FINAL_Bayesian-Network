@@ -1,11 +1,13 @@
 import { HeartPulse } from "lucide-react";
 import { useState } from "react";
+import { useI18n } from "../i18n/I18nContext";
 
 /**
  * Uses /assets/logo.png when the file exists (add it to frontend/public/assets/),
  * otherwise falls back to a clean text logo.
  */
 export function Logo({ inverted = false }: { inverted?: boolean }) {
+  const { t } = useI18n();
   const [imageOk, setImageOk] = useState(true);
   const text = inverted ? "text-white" : "text-navy";
   return (
@@ -13,7 +15,7 @@ export function Logo({ inverted = false }: { inverted?: boolean }) {
       {imageOk ? (
         <img
           src="/assets/logo.png"
-          alt="HealthCheck logo"
+          alt={t("logo.alt")}
           className="h-9 w-auto"
           onError={() => setImageOk(false)}
         />

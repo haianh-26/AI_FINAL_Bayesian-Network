@@ -1,6 +1,6 @@
 import { Bar, BarChart, CartesianGrid, LabelList, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { useI18n } from "../i18n/I18nContext";
 import type { DiseasePrediction } from "../types/api";
-import { formatPercent } from "../utils/format";
 
 interface Datum {
   name: string;
@@ -8,21 +8,23 @@ interface Datum {
 }
 
 function ChartTooltip({ active, payload }: { active?: boolean; payload?: { payload: Datum }[] }) {
+  const { t, formatPercent } = useI18n();
   if (!active || !payload?.length) return null;
   const d = payload[0].payload;
   return (
     <div className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs shadow-md">
       <p className="font-semibold text-navy">{d.name}</p>
-      <p className="text-slate-600">Posterior probability: {formatPercent(d.probability, 2)}</p>
+      <p className="text-slate-600">{t("chart.tooltip", { pct: formatPercent(d.probability, 2) })}</p>
     </div>
   );
 }
 
 /** Horizontal bar chart of the posterior probabilities returned by the API (single series). */
 export function ProbabilityChart({ predictions }: { predictions: DiseasePrediction[] }) {
-  const data: Datum[] = predictions.map((p) => ({ name: p.name, probability: p.probability }));
+  const { t, diseaseName, formatPercent } = useI18n();
+  const data: Datum[] = predictions.map((p) => ({ name: diseaseName(p.disease, p.name), probability: p.probability }));
   return (
-    <figure aria-label="Posterior probability of the top predicted diseases" data-testid="probability-chart">
+    <figure aria-label={t("chart.aria")} data-testid="probability-chart">
       <div className="h-56 w-full">
         <ResponsiveContainer width="100%" height="100%">
           <BarChart data={data} layout="vertical" margin={{ top: 4, right: 56, bottom: 4, left: 8 }} barCategoryGap={14}>
@@ -58,8 +60,7 @@ export function ProbabilityChart({ predictions }: { predictions: DiseasePredicti
         </ResponsiveContainer>
       </div>
       <figcaption className="mt-2 text-xs text-slate-500">
-        Posterior P(disease | selected symptoms) for the top {data.length} diseases, computed by Variable Elimination.
-        The full distribution over all diseases sums to 100%; only the top {data.length} are shown.
+        {t("chart.caption", { count: data.length })}
       </figcaption>
     </figure>
   );

@@ -1,0 +1,182 @@
+/**
+ * English UI strings: the source of truth and the fallback for every other language.
+ * Placeholders use {name}. A key ending in "_one" is used instead of the base key when
+ * the `count` variable is 1. <b>…</b> marks bold text for t.rich().
+ */
+export const en = {
+  "meta.title": "HealthCheck – Smart Symptom Checker",
+
+  "lang.label": "Language",
+  "lang.en": "English",
+  "lang.vi": "Tiếng Việt",
+
+  "nav.home": "Home",
+  "nav.checker": "Symptom Checker",
+  "nav.healthInfo": "Health Information",
+  "nav.about": "About",
+  "nav.main": "Main",
+  "nav.mobile": "Mobile",
+  "nav.openMenu": "Open menu",
+  "nav.closeMenu": "Close menu",
+  "nav.skip": "Skip to content",
+  "nav.homeLink": "HealthCheck home",
+  "footer.tagline": "Smart symptom checker for general health information. Results are not a medical diagnosis.",
+  "logo.alt": "HealthCheck logo",
+
+  "common.loading": "Loading…",
+  "common.tryAgain": "Try again",
+  "common.disclaimerTitle": "Medical disclaimer. ",
+  "common.disclaimer":
+    "HealthCheck provides general health information only. Its results are not a medical diagnosis. If you are unwell, contact a qualified health professional; in an emergency, call your local emergency number.",
+  "common.symptomsSelected": "{count} symptoms selected",
+  "common.symptomsSelected_one": "{count} symptom selected",
+
+  "error.network": "Cannot connect to HealthCheck right now. Please check that the service is running and try again.",
+  "error.unavailable": "The symptom checker is temporarily unavailable. Please try again later.",
+  "error.notFound": "The requested information could not be found.",
+  "error.invalid": "Some of the selected symptoms could not be processed. Please review your selection and try again.",
+  "error.generic": "Something went wrong. Please try again.",
+
+  "home.eyebrow": "Smart Symptom Checker",
+  "home.title": "Understand how your symptoms relate to common conditions",
+  "home.intro":
+    "Select the symptoms you have and HealthCheck will show the conditions that best match them, together with trusted health information from WHO, NHS and MedlinePlus.",
+  "home.start": "Start Symptom Assessment",
+  "home.learnMore": "Learn more",
+  "home.status": "Checker status",
+  "home.connecting": "Connecting…",
+  "home.unavailable": "Service unavailable — please try again later.",
+  "home.symptoms": "Symptoms",
+  "home.conditions": "Conditions",
+  "home.ready": "Ready to use",
+  "home.notReady": "Temporarily unavailable",
+  "home.howItWorks": "How it works",
+  "home.step1.title": "1. Select your symptoms",
+  "home.step1.text": "Search or browse the list and select the symptoms you have.",
+  "home.step2.title": "2. Review your selection",
+  "home.step2.text": "Check your list before continuing. You only need to select the symptoms you have.",
+  "home.step3.title": "3. Get your results",
+  "home.step3.text": "HealthCheck compares your symptoms with a range of common health conditions.",
+  "home.step4.title": "4. Explore the results",
+  "home.step4.text": "See the three conditions that best match your symptoms, with trusted health information.",
+  "home.eduTitle": "Educational, not diagnostic",
+  "home.eduText":
+    "HealthCheck covers a limited number of common conditions. It cannot take into account your medical history, an examination or tests, and its results are not a diagnosis. Always talk to a health professional about your health.",
+
+  "steps.aria": "Assessment progress",
+  "steps.select": "Select symptoms",
+  "steps.review": "Review",
+  "steps.results": "Results",
+
+  "checker.eyebrow": "Step 1",
+  "checker.title": "Select your symptoms",
+  "checker.intro": "Choose every symptom that you <b>have</b>. You don't need to mark symptoms you don't have.",
+  "checker.searchLabel": "Search symptoms",
+  "checker.searchPlaceholder": "Search symptoms, e.g. fever, cough, rash…",
+  "checker.filterLabel": "Filter by category",
+  "checker.all": "All",
+  "checker.loading": "Loading symptoms…",
+  "checker.noMatchTitle": "No matching symptoms",
+  "checker.noMatchText": "No symptom matches “{query}”. Try a different word or clear the filter.",
+  "checker.showing": "Showing {shown} of {total} symptoms",
+  "checker.selectionAria": "Your selection",
+  "checker.selectedTitle": "Selected symptoms",
+  "checker.selectedCount": "{count} selected",
+  "checker.noneSelected": "No symptoms selected yet. Select at least one to continue.",
+  "checker.limit": "You can select up to {max} symptoms.",
+  "checker.review": "Review symptoms",
+  "checker.clearAll": "Clear all",
+  "checker.mobileReview": "Review",
+
+  "selected.aria": "Selected symptoms",
+  "selected.remove": "Remove {name}",
+
+  "review.eyebrow": "Step 2",
+  "review.title": "Review your symptoms",
+  "review.intro": "Check the list below before getting your results. You can remove symptoms or go back to add more.",
+  "review.emptyTitle": "No symptoms selected",
+  "review.emptyText": "Select at least one symptom before requesting results.",
+  "review.goSelect": "Go to symptom selection",
+  "review.addMore": "Add more",
+  "review.submitting": "Getting results…",
+  "review.submit": "Confirm and get results",
+  "review.back": "Back to symptom list",
+  "review.howTitle": "How your answers are used",
+  "review.how1Strong": "Only your selected symptoms are used.",
+  "review.how1": "Make sure the list includes every symptom you have.",
+  "review.how2Strong": "You don't need to mark symptoms you don't have.",
+  "review.how2": "Symptoms you leave out are simply not counted.",
+  "review.how3": "Your results show the conditions that best match the symptoms you selected.",
+
+  "results.emptyTitle": "No results yet",
+  "results.emptyText": "Select and review your symptoms to run an assessment.",
+  "results.goReview": "Go to review",
+  "results.start": "Start an assessment",
+  "results.eyebrow": "Step 3",
+  "results.title": "Your assessment results",
+  "results.summary":
+    "Based on {count} selected symptoms, the condition that best matches your answers is <b>{name}</b> ({pct}).",
+  "results.summary_one":
+    "Based on {count} selected symptom, the condition that best matches your answers is <b>{name}</b> ({pct}).",
+  "results.top3": "Top 3 predicted conditions",
+  "results.yourSymptoms": "Your symptoms",
+  "results.match": "match",
+  "results.detailsAria": "Prediction details",
+  "results.aboutCondition": "General medical information about {name}",
+  "results.sourcesNote": "General information summarised from WHO, NHS and MedlinePlus.",
+  "results.readTitle": "How to read these numbers",
+  "results.readText":
+    "The percentages show how closely your symptoms match each condition compared with the other conditions HealthCheck covers. A high percentage does not mean you have the condition: HealthCheck covers only a limited number of conditions and does not know your medical history, examination or test results.",
+  "results.newAssessment": "Start a new assessment",
+  "results.editSymptoms": "Edit symptoms",
+
+  "chart.tooltip": "Match: {pct}",
+  "chart.aria": "How closely your symptoms match the top conditions",
+  "chart.caption": "How closely your symptoms match the top {count} conditions.",
+
+  "info.common": "Common symptoms",
+  "info.selfCare": "General self-care",
+  "info.whenToSeek": "When to seek medical attention",
+  "info.warning": "Warning signs",
+  "info.references": "References",
+  "info.newTab": "(opens in a new tab)",
+  "info.unavailable": "Verified educational information is not available for this condition.",
+
+  "health.eyebrow": "Health information",
+  "health.title": "Health conditions",
+  "health.intro":
+    "General information about each of the conditions HealthCheck covers, summarised from WHO, NHS and MedlinePlus.",
+  "health.searchLabel": "Search conditions",
+  "health.searchPlaceholder": "Search conditions…",
+  "health.loading": "Loading health information…",
+  "health.noMatch": "No matching conditions",
+  "health.allConditions": "All conditions",
+  "kb.disclaimer":
+    "This information is general and educational. It is not medical advice, a diagnosis or a treatment plan. Always consult a qualified health professional about your own health.",
+
+  "about.eyebrow": "About",
+  "about.title": "About HealthCheck",
+  "about.intro":
+    "HealthCheck is a smart symptom checker. It helps you explore which common health conditions match the symptoms you have, and gives you clear, trusted information about them.",
+  "about.howTitle": "How to use HealthCheck",
+  "about.how1": "Open the Symptom Checker and select every symptom you have.",
+  "about.how2": "Review your list, remove anything that is not right, and get your results.",
+  "about.how3": "See the three conditions that best match your symptoms and read trusted information about each one.",
+  "about.coversTitle": "What HealthCheck covers",
+  "about.coversText":
+    "HealthCheck covers a range of common conditions, from colds and allergies to infections and long-term conditions. Health information is summarised from WHO, NHS and MedlinePlus.",
+  "about.importantTitle": "Important to know",
+  "about.imp1": "HealthCheck only covers a limited number of conditions, so your condition may not be listed.",
+  "about.imp2": "It does not know your age, medical history, how long you have had symptoms, or any test results.",
+  "about.imp3": "A high match percentage does not mean you have the condition.",
+  "about.imp4": "Always talk to a health professional about your health, and seek urgent help for warning signs.",
+  "about.sourcesTitle": "Trusted sources",
+  "about.sourcesText":
+    "The health information in HealthCheck links to its original sources so you can read more: the World Health Organization (WHO), the UK National Health Service (NHS) and MedlinePlus from the U.S. National Library of Medicine.",
+
+  "notFound.title": "Page not found",
+  "notFound.text": "The page you are looking for does not exist.",
+  "notFound.back": "Back to home",
+} as const;
+
+export type TranslationKey = keyof typeof en;

@@ -14,9 +14,15 @@ export const API_BASE_URL: string = (import.meta.env.VITE_API_BASE_URL ?? "http:
   "",
 );
 
+/**
+ * Request timeout in ms (VITE_API_TIMEOUT_MS). Free hosting can take up to a minute to
+ * wake a sleeping backend, so deployments set a longer value than the local default.
+ */
+const API_TIMEOUT_MS = Number(import.meta.env.VITE_API_TIMEOUT_MS) || 15000;
+
 export const http = axios.create({
   baseURL: `${API_BASE_URL}/api`,
-  timeout: 15000,
+  timeout: API_TIMEOUT_MS,
   headers: { "Content-Type": "application/json" },
 });
 
@@ -37,7 +43,7 @@ export function toApiError(err: unknown): ApiError {
     const status = e.response?.status ?? null;
     if (!e.response) {
       return new ApiError(
-        `Cannot reach the HealthCheck API at ${API_BASE_URL}. Make sure the backend is running.`,
+        "Cannot connect to HealthCheck right now. Please check that the service is running and try again.",
         null,
       );
     }
@@ -54,7 +60,7 @@ export function toApiError(err: unknown): ApiError {
       message = d.message ?? message;
       if (d.unknown_symptoms?.length) message += ` (${d.unknown_symptoms.join(", ")})`;
     }
-    if (status === 503) message = "The prediction model is not available on the server. " + message;
+    if (status === 503) message = "The symptom checker is temporarily unavailable. Please try again later.";
     return new ApiError(message, status);
   }
   return new ApiError(err instanceof Error ? err.message : "Unexpected error.", null);

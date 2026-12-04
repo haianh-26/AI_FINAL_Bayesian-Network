@@ -1,6 +1,7 @@
 import { AlertTriangle, Inbox, Loader2, RefreshCw, ShieldAlert } from "lucide-react";
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 import { Link, type LinkProps } from "react-router-dom";
+import { useI18n } from "../i18n/I18nContext";
 
 type Variant = "primary" | "accent" | "secondary" | "ghost" | "danger";
 
@@ -46,23 +47,25 @@ export function PageHeader({ eyebrow, title, children }: { eyebrow?: string; tit
   );
 }
 
-export function LoadingState({ label = "Loading…" }: { label?: string }) {
+export function LoadingState({ label }: { label?: string }) {
+  const { t } = useI18n();
   return (
     <div role="status" aria-live="polite" className="flex items-center justify-center gap-3 py-16 text-slate-500">
       <Loader2 className="h-5 w-5 animate-spin text-teal-dark" aria-hidden="true" />
-      <span>{label}</span>
+      <span>{label ?? t("common.loading")}</span>
     </div>
   );
 }
 
 export function ErrorState({ message, onRetry }: { message: string; onRetry?: () => void }) {
+  const { t } = useI18n();
   return (
     <div role="alert" className="flex flex-col items-center gap-3 rounded-xl border border-red-200 bg-red-50 px-6 py-10 text-center">
       <AlertTriangle className="h-7 w-7 text-red-600" aria-hidden="true" />
       <p className="max-w-lg text-sm text-red-800">{message}</p>
       {onRetry && (
         <Button variant="danger" onClick={onRetry}>
-          <RefreshCw className="h-4 w-4" aria-hidden="true" /> Try again
+          <RefreshCw className="h-4 w-4" aria-hidden="true" /> {t("common.tryAgain")}
         </Button>
       )}
     </div>
@@ -80,6 +83,7 @@ export function EmptyState({ title, children }: { title: string; children?: Reac
 }
 
 export function Disclaimer({ text, compact = false }: { text?: string; compact?: boolean }) {
+  const { t } = useI18n();
   return (
     <div
       role="note"
@@ -87,9 +91,8 @@ export function Disclaimer({ text, compact = false }: { text?: string; compact?:
     >
       <ShieldAlert className="mt-0.5 h-5 w-5 flex-none text-amber-700" aria-hidden="true" />
       <p>
-        <strong className="font-semibold">Medical disclaimer. </strong>
-        {text ??
-          "HealthCheck is an academic project. Its results are statistical estimates learned from a public dataset and are not a medical diagnosis. If you are unwell, contact a qualified health professional; in an emergency, call your local emergency number."}
+        <strong className="font-semibold">{t("common.disclaimerTitle")}</strong>
+        {text ?? t("common.disclaimer")}
       </p>
     </div>
   );

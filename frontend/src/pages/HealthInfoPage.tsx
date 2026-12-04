@@ -4,28 +4,37 @@ import { Link, useParams } from "react-router-dom";
 import { DiseaseInfoPanel } from "../components/DiseaseInfoPanel";
 import { ButtonLink, Card, Disclaimer, EmptyState, ErrorState, LoadingState, PageHeader } from "../components/ui";
 import { useAsync } from "../hooks/useAsync";
+import { useI18n } from "../i18n/I18nContext";
 import { api } from "../services/api";
 
 export function HealthInfoPage() {
   const { data, error, loading, reload } = useAsync(() => api.diseases(), []);
+  const { t, localizeDisease, apiText, errorMessage } = useI18n();
   const [query, setQuery] = useState("");
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return (data?.diseases ?? []).filter(
-      (d) => !q || d.name.toLowerCase().includes(q) || d.label.toLowerCase().includes(q),
-    );
-  }, [data, query]);
+    // Search the displayed (translated) name as well as the English name and label.
+    return (data?.diseases ?? [])
+      .map((d) => ({ original: d, shown: localizeDisease(d) }))
+      .filter(
+        ({ original: d, shown }) =>
+          !q ||
+          shown.name.toLowerCase().includes(q) ||
+          d.name.toLowerCase().includes(q) ||
+          d.label.toLowerCase().includes(q),
+      )
+      .map(({ shown }) => shown);
+  }, [data, query, localizeDisease]);
 
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="Health information" title="Conditions covered by the model">
-        General educational information about each of the conditions in the training dataset, summarised from WHO, NHS
-        and MedlinePlus. This information is kept separate from the Bayesian Network and does not affect predictions.
+      <PageHeader eyebrow={t("health.eyebrow")} title={t("health.title")}>
+        {t("health.intro")}
       </PageHeader>
 
       <div className="relative max-w-md">
         <label htmlFor="disease-search" className="sr-only">
-          Search conditions
+          {t("health.searchLabel")}
         </label>
         <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" aria-hidden="true" />
         <input
@@ -33,14 +42,14 @@ export function HealthInfoPage() {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search conditions…"
+          placeholder={t("health.searchPlaceholder")}
           className="w-full rounded-lg border border-slate-300 bg-white py-2.5 pl-9 pr-3 text-sm text-navy focus:border-teal-dark focus:outline-none"
         />
       </div>
 
-      {loading && <LoadingState label="Loading health information…" />}
-      {error && <ErrorState message={error.message} onRetry={reload} />}
-      {data && filtered.length === 0 && <EmptyState title="No matching conditions" />}
+      {loading && <LoadingState label={t("health.loading")} />}
+      {error && <ErrorState message={errorMessage(error)} onRetry={reload} />}
+      {data && filtered.length === 0 && <EmptyState title={t("health.noMatch")} />}
       {data && filtered.length > 0 && (
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((d) => (
@@ -59,7 +68,7 @@ export function HealthInfoPage() {
           ))}
         </ul>
       )}
-      {data && <Disclaimer text={data.disclaimer} compact />}
+      {data && <Disclaimer text={apiText("kb.disclaimer", data.disclaimer)} compact />}
     </div>
   );
 }
@@ -67,18 +76,17 @@ export function HealthInfoPage() {
 export function DiseaseDetailPage() {
   const { slug = "" } = useParams();
   const { data, error, loading, reload } = useAsync(() => api.disease(slug), [slug]);
+  const { t, diseaseName, errorMessage } = useI18n();
   return (
     <div className="space-y-6">
       <ButtonLink to="/health-info" variant="ghost" className="px-2">
-        <ArrowLeft className="h-4 w-4" aria-hidden="true" /> All conditions
+        <ArrowLeft className="h-4 w-4" aria-hidden="true" /> {t("health.allConditions")}
       </ButtonLink>
       {loading && <LoadingState />}
-      {error && <ErrorState message={error.message} onRetry={error.status === 404 ? undefined : reload} />}
+      {error && <ErrorState message={errorMessage(error)} onRetry={error.status === 404 ? undefined : reload} />}
       {data && (
         <>
-          <PageHeader eyebrow="Health information" title={data.name}>
-            {data.name !== data.label && <span className="text-sm text-slate-500">Dataset label: {data.label}</span>}
-          </PageHeader>
+          <PageHeader eyebrow={t("health.eyebrow")} title={diseaseName(data.label, data.name)} />
           <Card className="p-6">
             <DiseaseInfoPanel info={data} />
           </Card>

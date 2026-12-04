@@ -1,0 +1,20 @@
+# Render Blueprint for the HealthCheck FastAPI backend (Render Free plan).
+# The whole repository is deployed so the backend can load the trained model in models/.
+services:
+  - type: web
+    name: healthcheck-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.11
+      - key: HEALTHCHECK_LOG_LEVEL
+        value: INFO
+      # Comma-separated list of allowed frontend origins, e.g. https://healthcheck.vercel.app
+      # (set in the Render dashboard after the Vercel URL is known).
+      - key: HEALTHCHECK_CORS_ORIGINS
+        sync: false

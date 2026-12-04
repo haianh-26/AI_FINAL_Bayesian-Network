@@ -1,5 +1,6 @@
 import { AlertOctagon, BookOpen, ExternalLink, HeartHandshake, Stethoscope } from "lucide-react";
 import type { ReactNode } from "react";
+import { useI18n } from "../i18n/I18nContext";
 import type { DiseaseInfo } from "../types/api";
 
 function Section({ icon, title, items, tone = "default" }: {
@@ -25,22 +26,24 @@ function Section({ icon, title, items, tone = "default" }: {
 }
 
 /** Educational information from the knowledge base (separate from model inference). */
-export function DiseaseInfoPanel({ info }: { info: DiseaseInfo }) {
+export function DiseaseInfoPanel({ info: original }: { info: DiseaseInfo }) {
+  const { t, localizeDisease } = useI18n();
+  const info = localizeDisease(original);
   if (!info.info_available) {
-    return <p className="text-sm text-slate-600">Verified educational information is not available for this condition.</p>;
+    return <p className="text-sm text-slate-600">{t("info.unavailable")}</p>;
   }
   return (
     <div className="space-y-5">
       {info.description && <p className="text-slate-700">{info.description}</p>}
       <div className="grid gap-5 md:grid-cols-2">
-        <Section icon={<Stethoscope className="h-4 w-4 text-teal-dark" aria-hidden="true" />} title="Common symptoms" items={info.common_symptoms} />
-        <Section icon={<HeartHandshake className="h-4 w-4 text-teal-dark" aria-hidden="true" />} title="General self-care" items={info.self_care} />
-        <Section icon={<BookOpen className="h-4 w-4 text-teal-dark" aria-hidden="true" />} title="When to seek medical attention" items={info.when_to_seek_care} />
-        <Section icon={<AlertOctagon className="h-4 w-4 text-red-700" aria-hidden="true" />} title="Warning signs" items={info.warning_signs} tone="warning" />
+        <Section icon={<Stethoscope className="h-4 w-4 text-teal-dark" aria-hidden="true" />} title={t("info.common")} items={info.common_symptoms} />
+        <Section icon={<HeartHandshake className="h-4 w-4 text-teal-dark" aria-hidden="true" />} title={t("info.selfCare")} items={info.self_care} />
+        <Section icon={<BookOpen className="h-4 w-4 text-teal-dark" aria-hidden="true" />} title={t("info.whenToSeek")} items={info.when_to_seek_care} />
+        <Section icon={<AlertOctagon className="h-4 w-4 text-red-700" aria-hidden="true" />} title={t("info.warning")} items={info.warning_signs} tone="warning" />
       </div>
       {info.references.length > 0 && (
         <div>
-          <h4 className="mb-2 text-sm font-semibold">References</h4>
+          <h4 className="mb-2 text-sm font-semibold">{t("info.references")}</h4>
           <ul className="space-y-1 text-sm">
             {info.references.map((r) => (
               <li key={r.url}>
@@ -52,7 +55,7 @@ export function DiseaseInfoPanel({ info }: { info: DiseaseInfo }) {
                 >
                   {r.publisher}: {r.title}
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span className="sr-only">(opens in a new tab)</span>
+                  <span className="sr-only">{t("info.newTab")}</span>
                 </a>
               </li>
             ))}
