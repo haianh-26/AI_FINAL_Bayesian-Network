@@ -1,0 +1,844 @@
+{
+ "total": 131,
+ "returned": 131,
+ "categories": [
+  {
+   "id": "general",
+   "name": "General & systemic",
+   "count": 23
+  },
+  {
+   "id": "skin",
+   "name": "Skin, hair & nails",
+   "count": 17
+  },
+  {
+   "id": "neuro",
+   "name": "Head, eyes & nervous system",
+   "count": 15
+  },
+  {
+   "id": "respiratory",
+   "name": "Nose, mouth, throat & breathing",
+   "count": 15
+  },
+  {
+   "id": "cardio",
+   "name": "Heart & circulation",
+   "count": 6
+  },
+  {
+   "id": "digestive",
+   "name": "Digestive system & liver",
+   "count": 23
+  },
+  {
+   "id": "urinary",
+   "name": "Urinary & reproductive",
+   "count": 8
+  },
+  {
+   "id": "musculoskeletal",
+   "name": "Muscles, bones & joints",
+   "count": 14
+  },
+  {
+   "id": "mental",
+   "name": "Mood & concentration",
+   "count": 5
+  },
+  {
+   "id": "history",
+   "name": "History & risk factors",
+   "count": 5
+  }
+ ],
+ "symptoms": [
+  {
+   "id": "abdominal_pain",
+   "label": "Abdominal pain",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "abnormal_menstruation",
+   "label": "Abnormal menstruation",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "acidity",
+   "label": "Acidity",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "acute_liver_failure",
+   "label": "Acute liver failure",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "altered_sensorium",
+   "label": "Altered consciousness",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "anxiety",
+   "label": "Anxiety",
+   "category_id": "mental",
+   "category": "Mood & concentration"
+  },
+  {
+   "id": "back_pain",
+   "label": "Back pain",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "belly_pain",
+   "label": "Belly pain",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "blackheads",
+   "label": "Blackheads",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "bladder_discomfort",
+   "label": "Bladder discomfort",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "blister",
+   "label": "Blister",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "blood_in_sputum",
+   "label": "Blood in sputum",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "bloody_stool",
+   "label": "Bloody stool",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "blurred_and_distorted_vision",
+   "label": "Blurred and distorted vision",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "breathlessness",
+   "label": "Breathlessness",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "brittle_nails",
+   "label": "Brittle nails",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "bruising",
+   "label": "Bruising",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "burning_micturition",
+   "label": "Burning on urination",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "chest_pain",
+   "label": "Chest pain",
+   "category_id": "cardio",
+   "category": "Heart & circulation"
+  },
+  {
+   "id": "chills",
+   "label": "Chills",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "cold_hands_and_feets",
+   "label": "Cold hands and feet",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "coma",
+   "label": "Coma",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "congestion",
+   "label": "Congestion",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "continuous_feel_of_urine",
+   "label": "Constant urge to urinate",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "constipation",
+   "label": "Constipation",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "continuous_sneezing",
+   "label": "Continuous sneezing",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "cough",
+   "label": "Cough",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "cramps",
+   "label": "Cramps",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "dark_urine",
+   "label": "Dark urine",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "dehydration",
+   "label": "Dehydration",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "depression",
+   "label": "Depression",
+   "category_id": "mental",
+   "category": "Mood & concentration"
+  },
+  {
+   "id": "diarrhoea",
+   "label": "Diarrhoea",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "dischromic_patches",
+   "label": "Discoloured skin patches",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "distention_of_abdomen",
+   "label": "Distention of abdomen",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "dizziness",
+   "label": "Dizziness",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "drying_and_tingling_lips",
+   "label": "Drying and tingling lips",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "enlarged_thyroid",
+   "label": "Enlarged thyroid",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "excessive_hunger",
+   "label": "Excessive hunger",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "extra_marital_contacts",
+   "label": "Extra-marital sexual contacts",
+   "category_id": "history",
+   "category": "History & risk factors"
+  },
+  {
+   "id": "family_history",
+   "label": "Family history",
+   "category_id": "history",
+   "category": "History & risk factors"
+  },
+  {
+   "id": "fast_heart_rate",
+   "label": "Fast heart rate",
+   "category_id": "cardio",
+   "category": "Heart & circulation"
+  },
+  {
+   "id": "fatigue",
+   "label": "Fatigue",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "fluid_overload",
+   "label": "Fluid overload",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "foul_smell_of_urine",
+   "label": "Foul smell of urine",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "polyuria",
+   "label": "Frequent urination (polyuria)",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "headache",
+   "label": "Headache",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "high_fever",
+   "label": "High fever",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "hip_joint_pain",
+   "label": "Hip joint pain",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "history_of_alcohol_consumption",
+   "label": "History of alcohol consumption",
+   "category_id": "history",
+   "category": "History & risk factors"
+  },
+  {
+   "id": "increased_appetite",
+   "label": "Increased appetite",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "indigestion",
+   "label": "Indigestion",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "inflammatory_nails",
+   "label": "Inflammatory nails",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "internal_itching",
+   "label": "Internal itching",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "irregular_sugar_level",
+   "label": "Irregular blood sugar level",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "irritability",
+   "label": "Irritability",
+   "category_id": "mental",
+   "category": "Mood & concentration"
+  },
+  {
+   "id": "irritation_in_anus",
+   "label": "Irritation in anus",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "itching",
+   "label": "Itching",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "joint_pain",
+   "label": "Joint pain",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "knee_pain",
+   "label": "Knee pain",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "lack_of_concentration",
+   "label": "Lack of concentration",
+   "category_id": "mental",
+   "category": "Mood & concentration"
+  },
+  {
+   "id": "lethargy",
+   "label": "Lethargy",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "loss_of_appetite",
+   "label": "Loss of appetite",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "loss_of_balance",
+   "label": "Loss of balance",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "loss_of_smell",
+   "label": "Loss of smell",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "malaise",
+   "label": "Malaise",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "mild_fever",
+   "label": "Mild fever",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "mood_swings",
+   "label": "Mood swings",
+   "category_id": "mental",
+   "category": "Mood & concentration"
+  },
+  {
+   "id": "movement_stiffness",
+   "label": "Movement stiffness",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "mucoid_sputum",
+   "label": "Mucoid sputum",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "muscle_pain",
+   "label": "Muscle pain",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "muscle_wasting",
+   "label": "Muscle wasting",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "muscle_weakness",
+   "label": "Muscle weakness",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "nausea",
+   "label": "Nausea",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "neck_pain",
+   "label": "Neck pain",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "nodal_skin_eruptions",
+   "label": "Nodular skin eruptions",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "obesity",
+   "label": "Obesity",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "pain_behind_the_eyes",
+   "label": "Pain behind the eyes",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "pain_during_bowel_movements",
+   "label": "Pain during bowel movements",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "pain_in_anal_region",
+   "label": "Pain in anal region",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "painful_walking",
+   "label": "Painful walking",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "palpitations",
+   "label": "Palpitations",
+   "category_id": "cardio",
+   "category": "Heart & circulation"
+  },
+  {
+   "id": "passage_of_gases",
+   "label": "Passage of gases",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "patches_in_throat",
+   "label": "Patches in throat",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "phlegm",
+   "label": "Phlegm",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "prominent_veins_on_calf",
+   "label": "Prominent veins on calf",
+   "category_id": "cardio",
+   "category": "Heart & circulation"
+  },
+  {
+   "id": "puffy_face_and_eyes",
+   "label": "Puffy face and eyes",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "pus_filled_pimples",
+   "label": "Pus-filled pimples",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "receiving_blood_transfusion",
+   "label": "Received blood transfusion",
+   "category_id": "history",
+   "category": "History & risk factors"
+  },
+  {
+   "id": "receiving_unsterile_injections",
+   "label": "Received unsterile injections",
+   "category_id": "history",
+   "category": "History & risk factors"
+  },
+  {
+   "id": "red_sore_around_nose",
+   "label": "Red sore around nose",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "red_spots_over_body",
+   "label": "Red spots over body",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "redness_of_eyes",
+   "label": "Redness of eyes",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "restlessness",
+   "label": "Restlessness",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "runny_nose",
+   "label": "Runny nose",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "rusty_sputum",
+   "label": "Rusty sputum",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "scurring",
+   "label": "Scarring",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "shivering",
+   "label": "Shivering",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "silver_like_dusting",
+   "label": "Silvery skin scaling",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "sinus_pressure",
+   "label": "Sinus pressure",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "skin_peeling",
+   "label": "Skin peeling",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "skin_rash",
+   "label": "Skin rash",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "slurred_speech",
+   "label": "Slurred speech",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "small_dents_in_nails",
+   "label": "Small dents in nails",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "spinning_movements",
+   "label": "Spinning movements",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "spotting_urination",
+   "label": "Spotting during urination",
+   "category_id": "urinary",
+   "category": "Urinary & reproductive"
+  },
+  {
+   "id": "stiff_neck",
+   "label": "Stiff neck",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "stomach_bleeding",
+   "label": "Stomach bleeding",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "stomach_pain",
+   "label": "Stomach pain",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "sunken_eyes",
+   "label": "Sunken eyes",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "sweating",
+   "label": "Sweating",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "swelling_joints",
+   "label": "Swelling joints",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "swelling_of_stomach",
+   "label": "Swelling of stomach",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "swollen_blood_vessels",
+   "label": "Swollen blood vessels",
+   "category_id": "cardio",
+   "category": "Heart & circulation"
+  },
+  {
+   "id": "swollen_extremeties",
+   "label": "Swollen extremities",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "swollen_legs",
+   "label": "Swollen legs",
+   "category_id": "cardio",
+   "category": "Heart & circulation"
+  },
+  {
+   "id": "swelled_lymph_nodes",
+   "label": "Swollen lymph nodes",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "throat_irritation",
+   "label": "Throat irritation",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "toxic_look_typhos",
+   "label": "Toxic look (typhos)",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "ulcers_on_tongue",
+   "label": "Ulcers on tongue",
+   "category_id": "respiratory",
+   "category": "Nose, mouth, throat & breathing"
+  },
+  {
+   "id": "unsteadiness",
+   "label": "Unsteadiness",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "visual_disturbances",
+   "label": "Visual disturbances",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "vomiting",
+   "label": "Vomiting",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "watering_from_eyes",
+   "label": "Watering from eyes",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "weakness_in_limbs",
+   "label": "Weakness in limbs",
+   "category_id": "musculoskeletal",
+   "category": "Muscles, bones & joints"
+  },
+  {
+   "id": "weakness_of_one_body_side",
+   "label": "Weakness of one body side",
+   "category_id": "neuro",
+   "category": "Head, eyes & nervous system"
+  },
+  {
+   "id": "weight_gain",
+   "label": "Weight gain",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "weight_loss",
+   "label": "Weight loss",
+   "category_id": "general",
+   "category": "General & systemic"
+  },
+  {
+   "id": "yellow_crust_ooze",
+   "label": "Yellow crust ooze",
+   "category_id": "skin",
+   "category": "Skin, hair & nails"
+  },
+  {
+   "id": "yellow_urine",
+   "label": "Yellow urine",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "yellowing_of_eyes",
+   "label": "Yellowing of eyes",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  },
+  {
+   "id": "yellowish_skin",
+   "label": "Yellowish skin",
+   "category_id": "digestive",
+   "category": "Digestive system & liver"
+  }
+ ]
+}

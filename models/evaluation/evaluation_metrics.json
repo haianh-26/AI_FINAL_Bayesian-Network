@@ -1,0 +1,277 @@
+{
+  "generated_at": "2026-12-04T13:04:42+00:00",
+  "model_version": "1.0.0",
+  "model_sha256": "8a32fc9c872d84df5526452bad4b7a645904004a78a9e47bae42dd86f86a1401",
+  "evaluation_dataset": "Testing.csv",
+  "inference_semantics": "present symptoms = evidence (state 1); all other symptoms unknown and marginalised by VariableElimination",
+  "averaging": "macro = unweighted mean over classes present in the sample; weighted = support-weighted mean",
+  "testing": {
+    "n_samples": 42,
+    "n_classes_in_sample": 41,
+    "accuracy": 0.9285714285714286,
+    "top3_accuracy": 0.9761904761904762,
+    "precision_macro": 0.9146341463414634,
+    "recall_macro": 0.9390243902439024,
+    "f1_macro": 0.9186991869918698,
+    "precision_weighted": 0.9166666666666666,
+    "recall_weighted": 0.9285714285714286,
+    "f1_weighted": 0.9126984126984126,
+    "log_loss": 0.1566018760885026,
+    "brier_multiclass": 0.0738187371833741,
+    "mean_true_class_probability": 0.9491472853655528,
+    "calibration": {
+      "n_bins": 10,
+      "ece": 0.047591459241189585,
+      "bins": [
+        {
+          "bin_lower": 0.0,
+          "bin_upper": 0.1,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.1,
+          "bin_upper": 0.2,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.2,
+          "bin_upper": 0.30000000000000004,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.30000000000000004,
+          "bin_upper": 0.4,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.4,
+          "bin_upper": 0.5,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.5,
+          "bin_upper": 0.6000000000000001,
+          "count": 2,
+          "accuracy": 0.0,
+          "mean_confidence": 0.5429002997162626
+        },
+        {
+          "bin_lower": 0.6000000000000001,
+          "bin_upper": 0.7000000000000001,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.7000000000000001,
+          "bin_upper": 0.8,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.8,
+          "bin_upper": 0.9,
+          "count": 0,
+          "accuracy": null,
+          "mean_confidence": null
+        },
+        {
+          "bin_lower": 0.9,
+          "bin_upper": 1.0,
+          "count": 40,
+          "accuracy": 0.975,
+          "mean_confidence": 0.9978260172174359
+        }
+      ],
+      "mean_top1_confidence": 0.9761628878126181,
+      "top1_accuracy": 0.9285714285714286
+    }
+  },
+  "testing_overlap_with_training": {
+    "test_rows": 42,
+    "test_rows_identical_to_a_training_row": 41,
+    "test_symptom_vectors_seen_in_training": 41,
+    "test_row_indices_not_seen_in_training": [
+      41
+    ]
+  },
+  "supplementary": {
+    "grouped_cv_training": {
+      "description": "StratifiedGroupKFold inside Training; groups = identical symptom vectors; each held-out pattern evaluated once.",
+      "n_splits": 5,
+      "folds": [
+        {
+          "fold": 0,
+          "n_val_patterns": 57,
+          "accuracy": 0.9824561403508771,
+          "top3_accuracy": 1.0,
+          "f1_macro": 0.9705882352941176
+        },
+        {
+          "fold": 1,
+          "n_val_patterns": 62,
+          "accuracy": 0.9193548387096774,
+          "top3_accuracy": 1.0,
+          "f1_macro": 0.9666666666666667
+        },
+        {
+          "fold": 2,
+          "n_val_patterns": 60,
+          "accuracy": 0.95,
+          "top3_accuracy": 1.0,
+          "f1_macro": 0.9539170506912442
+        },
+        {
+          "fold": 3,
+          "n_val_patterns": 62,
+          "accuracy": 0.9838709677419355,
+          "top3_accuracy": 1.0,
+          "f1_macro": 0.9901960784313725
+        },
+        {
+          "fold": 4,
+          "n_val_patterns": 63,
+          "accuracy": 0.9206349206349206,
+          "top3_accuracy": 0.9841269841269841,
+          "f1_macro": 0.8982993197278912
+        }
+      ],
+      "pooled": {
+        "n_samples": 304,
+        "n_classes_in_sample": 41,
+        "accuracy": 0.9506578947368421,
+        "top3_accuracy": 0.9967105263157895,
+        "precision_macro": 0.9761874197689344,
+        "recall_macro": 0.9520034843205575,
+        "f1_macro": 0.9455194783821228,
+        "precision_weighted": 0.9710959141274239,
+        "recall_weighted": 0.9506578947368421,
+        "f1_weighted": 0.940676596026319,
+        "log_loss": 0.09923541722527957,
+        "brier_multiclass": 0.059448743414378905,
+        "mean_true_class_probability": 0.9536597317773338
+      },
+      "per_class_recall": {
+        "(vertigo) Paroymsal Positional Vertigo": 1.0,
+        "AIDS": 1.0,
+        "Acne": 1.0,
+        "Alcoholic hepatitis": 1.0,
+        "Allergy": 1.0,
+        "Arthritis": 1.0,
+        "Bronchial Asthma": 1.0,
+        "Cervical spondylosis": 1.0,
+        "Chicken pox": 1.0,
+        "Chronic cholestasis": 0.875,
+        "Common Cold": 1.0,
+        "Dengue": 1.0,
+        "Diabetes": 1.0,
+        "Dimorphic hemmorhoids(piles)": 1.0,
+        "Drug Reaction": 1.0,
+        "Fungal infection": 1.0,
+        "GERD": 1.0,
+        "Gastroenteritis": 1.0,
+        "Heart attack": 0.2,
+        "Hepatitis B": 1.0,
+        "Hepatitis C": 0.8571428571428571,
+        "Hepatitis D": 0.1,
+        "Hepatitis E": 1.0,
+        "Hypertension": 1.0,
+        "Hyperthyroidism": 1.0,
+        "Hypoglycemia": 1.0,
+        "Hypothyroidism": 1.0,
+        "Impetigo": 1.0,
+        "Jaundice": 1.0,
+        "Malaria": 1.0,
+        "Migraine": 1.0,
+        "Osteoarthristis": 1.0,
+        "Paralysis (brain hemorrhage)": 1.0,
+        "Peptic ulcer diseae": 1.0,
+        "Pneumonia": 1.0,
+        "Psoriasis": 1.0,
+        "Tuberculosis": 1.0,
+        "Typhoid": 1.0,
+        "Urinary tract infection": 1.0,
+        "Varicose veins": 1.0,
+        "hepatitis A": 1.0
+      },
+      "fold_accuracy_mean": 0.9512633734874821,
+      "fold_accuracy_std": 0.028263392351357993
+    },
+    "partial_evidence_testing": {
+      "description": "k random present symptoms per Testing record, 20 repeats, seed 42",
+      "results": [
+        {
+          "symptoms_revealed": 1,
+          "n_queries": 840,
+          "accuracy": 0.4357142857142857,
+          "top3_accuracy": 0.6595238095238095,
+          "log_loss": 1.4470729479964672,
+          "mean_true_class_probability": 0.355628552669358
+        },
+        {
+          "symptoms_revealed": 2,
+          "n_queries": 840,
+          "accuracy": 0.7011904761904761,
+          "top3_accuracy": 0.8988095238095238,
+          "log_loss": 0.5831622043372048,
+          "mean_true_class_probability": 0.7079685355185361
+        },
+        {
+          "symptoms_revealed": 3,
+          "n_queries": 840,
+          "accuracy": 0.8273809523809523,
+          "top3_accuracy": 0.9416666666666667,
+          "log_loss": 0.3109689822233712,
+          "mean_true_class_probability": 0.8425541552624967
+        },
+        {
+          "symptoms_revealed": 4,
+          "n_queries": 840,
+          "accuracy": 0.8892857142857142,
+          "top3_accuracy": 0.969047619047619,
+          "log_loss": 0.21530478954088322,
+          "mean_true_class_probability": 0.9060747131285583
+        }
+      ]
+    },
+    "dedup_training_sensitivity_on_testing": {
+      "note": "Informational only - not used to select the deployed model.",
+      "training_rows": 304,
+      "n_samples": 42,
+      "n_classes_in_sample": 41,
+      "accuracy": 0.9285714285714286,
+      "top3_accuracy": 1.0,
+      "precision_macro": 0.9146341463414634,
+      "recall_macro": 0.9390243902439024,
+      "f1_macro": 0.9186991869918698,
+      "precision_weighted": 0.9166666666666666,
+      "recall_weighted": 0.9285714285714286,
+      "f1_weighted": 0.9126984126984126,
+      "log_loss": 0.1478988408263088,
+      "brier_multiclass": 0.07171697024618295,
+      "mean_true_class_probability": 0.9084703450018872
+    }
+  },
+  "artifacts": [
+    "classification_report.csv",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "evaluation_metrics.json",
+    "grouped_cv_per_class_recall.png",
+    "partial_evidence.png",
+    "reliability_diagram.png",
+    "test_predictions.csv",
+    "evaluation_metrics.json"
+  ]
+}

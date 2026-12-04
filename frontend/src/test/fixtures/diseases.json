@@ -1,0 +1,294 @@
+{
+ "total": 41,
+ "disclaimer": "This information is general and educational. It is not medical advice, a diagnosis or a treatment plan. Always consult a qualified health professional about your own health.",
+ "sources_policy": "Summaries were written for this academic project from publicly available pages by WHO, NHS (UK) and MedlinePlus (U.S. National Library of Medicine). Each reference URL was checked to resolve (HTTP 200) and to match the topic by backend/tools/verify_knowledge_base.py. CDC pages were not used because they could not be retrieved automatically for verification. Readers should consult the linked source pages for complete and current information.",
+ "diseases": [
+  {
+   "label": "Acne",
+   "slug": "acne",
+   "name": "Acne",
+   "description": "A common skin condition in which hair follicles become blocked with oil and dead skin, causing spots, mainly on the face, back and chest. It is most common in teenagers but can occur at any age.",
+   "info_available": true
+  },
+  {
+   "label": "Drug Reaction",
+   "slug": "drug-reaction",
+   "name": "Adverse Drug Reaction / Drug Allergy",
+   "description": "An unwanted reaction to a medicine. Some are side effects, while drug allergies are reactions of the immune system to a medicine and can range from a mild rash to life-threatening anaphylaxis.",
+   "info_available": true
+  },
+  {
+   "label": "Alcoholic hepatitis",
+   "slug": "alcoholic-hepatitis",
+   "name": "Alcoholic Hepatitis (Alcohol-related Liver Disease)",
+   "description": "Inflammation and damage of the liver caused by drinking too much alcohol over a long period. It is part of alcohol-related liver disease, which can progress to cirrhosis.",
+   "info_available": true
+  },
+  {
+   "label": "Allergy",
+   "slug": "allergy",
+   "name": "Allergy",
+   "description": "An allergy is a reaction of the immune system to a usually harmless substance (allergen) such as pollen, dust mites, animal dander, certain foods or medicines.",
+   "info_available": true
+  },
+  {
+   "label": "Arthritis",
+   "slug": "arthritis",
+   "name": "Arthritis",
+   "description": "Arthritis is a general term for conditions that cause pain and inflammation in the joints. The most common types are osteoarthritis and rheumatoid arthritis.",
+   "info_available": true
+  },
+  {
+   "label": "Bronchial Asthma",
+   "slug": "bronchial-asthma",
+   "name": "Asthma",
+   "description": "A long-term condition affecting the airways of the lungs. The airways become inflamed and narrowed, making breathing difficult, often in episodes triggered by allergens, infections, exercise or cold air.",
+   "info_available": true
+  },
+  {
+   "label": "(vertigo) Paroymsal Positional Vertigo",
+   "slug": "vertigo-paroymsal-positional-vertigo",
+   "name": "Benign Paroxysmal Positional Vertigo (BPPV)",
+   "description": "A common inner-ear cause of vertigo: brief episodes of a spinning sensation triggered by changes in head position, such as rolling over in bed or looking up.",
+   "info_available": true
+  },
+  {
+   "label": "Cervical spondylosis",
+   "slug": "cervical-spondylosis",
+   "name": "Cervical Spondylosis",
+   "description": "Age-related wear and tear of the bones, discs and joints of the neck. It is very common and often causes no symptoms, but can cause neck pain and stiffness.",
+   "info_available": true
+  },
+  {
+   "label": "Chicken pox",
+   "slug": "chicken-pox",
+   "name": "Chickenpox",
+   "description": "A common, highly contagious illness caused by the varicella-zoster virus, causing an itchy spotty rash. It is usually mild in children but can be more serious in adults, pregnant women and people with weakened immunity.",
+   "info_available": true
+  },
+  {
+   "label": "Chronic cholestasis",
+   "slug": "chronic-cholestasis",
+   "name": "Cholestasis",
+   "description": "Cholestasis is a reduction or stoppage of bile flow from the liver. It can be caused by liver disease, blockage of the bile ducts (for example by gallstones), some medicines, or pregnancy.",
+   "info_available": true
+  },
+  {
+   "label": "Common Cold",
+   "slug": "common-cold",
+   "name": "Common Cold",
+   "description": "A mild viral infection of the nose, throat and sinuses. It usually gets better on its own within about 1 to 2 weeks.",
+   "info_available": true
+  },
+  {
+   "label": "Dengue",
+   "slug": "dengue",
+   "name": "Dengue",
+   "description": "A viral infection spread by Aedes mosquitoes, common in tropical and subtropical regions. Most cases are mild, but some develop severe dengue, which can be life-threatening.",
+   "info_available": true
+  },
+  {
+   "label": "Diabetes",
+   "slug": "diabetes",
+   "name": "Diabetes",
+   "description": "A long-term condition in which blood glucose (sugar) levels are too high, because the body does not produce enough insulin or cannot use it effectively. The main types are type 1 and type 2.",
+   "info_available": true
+  },
+  {
+   "label": "Fungal infection",
+   "slug": "fungal-infection",
+   "name": "Fungal Skin Infection",
+   "description": "Fungi can infect the skin, nails and other parts of the body. Common skin examples include ringworm, athlete's foot and fungal nail infections. They are usually not serious but can be persistent.",
+   "info_available": true
+  },
+  {
+   "label": "GERD",
+   "slug": "gerd",
+   "name": "Gastro-oesophageal Reflux Disease (GERD)",
+   "description": "A condition in which stomach acid frequently flows back up into the food pipe (oesophagus), causing heartburn and irritation.",
+   "info_available": true
+  },
+  {
+   "label": "Gastroenteritis",
+   "slug": "gastroenteritis",
+   "name": "Gastroenteritis",
+   "description": "Inflammation of the stomach and intestines, usually caused by a viral or bacterial infection, leading to diarrhoea and vomiting. It usually improves within a few days.",
+   "info_available": true
+  },
+  {
+   "label": "Dimorphic hemmorhoids(piles)",
+   "slug": "dimorphic-hemmorhoids-piles",
+   "name": "Haemorrhoids (Piles)",
+   "description": "Swollen blood vessels in and around the anus and lower rectum. They are common and often get better on their own within a few days.",
+   "info_available": true
+  },
+  {
+   "label": "Heart attack",
+   "slug": "heart-attack",
+   "name": "Heart Attack",
+   "description": "A medical emergency in which the blood supply to part of the heart muscle is suddenly blocked, usually by a blood clot. It needs immediate treatment.",
+   "info_available": true
+  },
+  {
+   "label": "hepatitis A",
+   "slug": "hepatitis-a",
+   "name": "Hepatitis A",
+   "description": "A liver infection caused by the hepatitis A virus, spread mainly through contaminated food or water or close contact with an infected person. It usually clears up on its own and does not become long-term. A vaccine is available.",
+   "info_available": true
+  },
+  {
+   "label": "Hepatitis B",
+   "slug": "hepatitis-b",
+   "name": "Hepatitis B",
+   "description": "A liver infection caused by the hepatitis B virus, spread through blood and other body fluids. It can be short-term (acute) or become a long-term (chronic) infection that may lead to cirrhosis or liver cancer. A vaccine is available.",
+   "info_available": true
+  },
+  {
+   "label": "Hepatitis C",
+   "slug": "hepatitis-c",
+   "name": "Hepatitis C",
+   "description": "A liver infection caused by the hepatitis C virus, mainly spread through blood. Many people have no symptoms for years. Effective antiviral medicines can cure most infections.",
+   "info_available": true
+  },
+  {
+   "label": "Hepatitis D",
+   "slug": "hepatitis-d",
+   "name": "Hepatitis D",
+   "description": "A liver infection caused by the hepatitis D virus, which can only infect people who also have hepatitis B. Co-infection can cause more severe liver disease. Hepatitis B vaccination also protects against hepatitis D.",
+   "info_available": true
+  },
+  {
+   "label": "Hepatitis E",
+   "slug": "hepatitis-e",
+   "name": "Hepatitis E",
+   "description": "A liver infection caused by the hepatitis E virus, mainly spread through contaminated drinking water (or undercooked meat in some regions). It usually clears on its own but can be severe in pregnancy.",
+   "info_available": true
+  },
+  {
+   "label": "AIDS",
+   "slug": "aids",
+   "name": "HIV / AIDS",
+   "description": "HIV is a virus that attacks the immune system. Without treatment it can progress to AIDS, the most advanced stage, in which the body becomes vulnerable to serious infections. Effective treatment allows people with HIV to live long, healthy lives.",
+   "info_available": true
+  },
+  {
+   "label": "Hypertension",
+   "slug": "hypertension",
+   "name": "Hypertension (High Blood Pressure)",
+   "description": "Persistently raised blood pressure. It rarely causes symptoms, but increases the risk of heart attack, stroke and kidney disease. The only way to know is to have it measured.",
+   "info_available": true
+  },
+  {
+   "label": "Hyperthyroidism",
+   "slug": "hyperthyroidism",
+   "name": "Hyperthyroidism (Overactive Thyroid)",
+   "description": "A condition in which the thyroid gland produces too much thyroid hormone, speeding up many body processes.",
+   "info_available": true
+  },
+  {
+   "label": "Hypoglycemia",
+   "slug": "hypoglycemia",
+   "name": "Hypoglycaemia (Low Blood Sugar)",
+   "description": "A blood sugar level that is too low. It mainly affects people with diabetes, especially those taking insulin or certain diabetes medicines, and needs prompt treatment.",
+   "info_available": true
+  },
+  {
+   "label": "Hypothyroidism",
+   "slug": "hypothyroidism",
+   "name": "Hypothyroidism (Underactive Thyroid)",
+   "description": "A condition in which the thyroid gland does not produce enough thyroid hormone, slowing down many body processes. It develops slowly and is diagnosed with a blood test.",
+   "info_available": true
+  },
+  {
+   "label": "Impetigo",
+   "slug": "impetigo",
+   "name": "Impetigo",
+   "description": "A common, contagious bacterial skin infection, most frequent in young children, causing sores that burst and leave golden-brown crusts.",
+   "info_available": true
+  },
+  {
+   "label": "Jaundice",
+   "slug": "jaundice",
+   "name": "Jaundice",
+   "description": "Yellowing of the skin and whites of the eyes caused by a build-up of bilirubin. In adults it is a sign of an underlying problem with the liver, gallbladder, pancreas or blood.",
+   "info_available": true
+  },
+  {
+   "label": "Malaria",
+   "slug": "malaria",
+   "name": "Malaria",
+   "description": "A life-threatening disease caused by Plasmodium parasites spread by infected mosquitoes. It is preventable and curable with prompt diagnosis and treatment.",
+   "info_available": true
+  },
+  {
+   "label": "Migraine",
+   "slug": "migraine",
+   "name": "Migraine",
+   "description": "A common condition causing moderate or severe headaches, usually a throbbing pain on one side of the head, often with other symptoms such as nausea and sensitivity to light.",
+   "info_available": true
+  },
+  {
+   "label": "Osteoarthristis",
+   "slug": "osteoarthristis",
+   "name": "Osteoarthritis",
+   "description": "The most common type of arthritis, in which the joints become painful and stiff. It most often affects the knees, hips and small joints of the hands.",
+   "info_available": true
+  },
+  {
+   "label": "Peptic ulcer diseae",
+   "slug": "peptic-ulcer-diseae",
+   "name": "Peptic (Stomach) Ulcer",
+   "description": "An open sore in the lining of the stomach or the first part of the small intestine. Common causes are Helicobacter pylori infection and regular use of anti-inflammatory painkillers.",
+   "info_available": true
+  },
+  {
+   "label": "Pneumonia",
+   "slug": "pneumonia",
+   "name": "Pneumonia",
+   "description": "Inflammation of the tissue in one or both lungs, usually caused by a bacterial or viral infection. It can be serious, especially in young children, older adults and people with other health problems.",
+   "info_available": true
+  },
+  {
+   "label": "Psoriasis",
+   "slug": "psoriasis",
+   "name": "Psoriasis",
+   "description": "A long-term skin condition that causes flaky, scaly patches of skin, often on the elbows, knees, scalp and lower back. It tends to come and go in flare-ups and is not contagious.",
+   "info_available": true
+  },
+  {
+   "label": "Paralysis (brain hemorrhage)",
+   "slug": "paralysis-brain-hemorrhage",
+   "name": "Stroke / Brain Haemorrhage",
+   "description": "A stroke happens when blood supply to part of the brain is cut off, either by a blockage or by bleeding in or around the brain (haemorrhagic stroke). It is a medical emergency and can cause paralysis.",
+   "info_available": true
+  },
+  {
+   "label": "Tuberculosis",
+   "slug": "tuberculosis",
+   "name": "Tuberculosis (TB)",
+   "description": "A bacterial infection spread through the air that mainly affects the lungs. It is curable with a full course of antibiotic treatment.",
+   "info_available": true
+  },
+  {
+   "label": "Typhoid",
+   "slug": "typhoid",
+   "name": "Typhoid Fever",
+   "description": "A bacterial infection caused by Salmonella Typhi, spread through contaminated food and water. It needs antibiotic treatment and can be serious if untreated.",
+   "info_available": true
+  },
+  {
+   "label": "Urinary tract infection",
+   "slug": "urinary-tract-infection",
+   "name": "Urinary Tract Infection (UTI)",
+   "description": "An infection of any part of the urinary system - the bladder, urethra or kidneys - usually caused by bacteria. UTIs are common, particularly in women.",
+   "info_available": true
+  },
+  {
+   "label": "Varicose veins",
+   "slug": "varicose-veins",
+   "name": "Varicose Veins",
+   "description": "Swollen and enlarged veins, usually blue or dark purple, most often in the legs. They are common and often not serious.",
+   "info_available": true
+  }
+ ]
+}

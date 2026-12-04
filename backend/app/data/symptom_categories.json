@@ -1,0 +1,79 @@
+{
+  "_note": "UI grouping and display labels only. Keys must be symptom nodes of the trained model (enforced by tests). This file has no influence on inference.",
+  "categories": [
+    {
+      "id": "general",
+      "name": "General & systemic",
+      "symptoms": ["chills", "shivering", "high_fever", "mild_fever", "fatigue", "lethargy", "malaise", "sweating", "dehydration", "weight_gain", "weight_loss", "obesity", "restlessness", "excessive_hunger", "increased_appetite", "toxic_look_typhos", "fluid_overload", "swelled_lymph_nodes", "irregular_sugar_level", "cold_hands_and_feets", "puffy_face_and_eyes", "enlarged_thyroid", "swollen_extremeties"]
+    },
+    {
+      "id": "skin",
+      "name": "Skin, hair & nails",
+      "symptoms": ["itching", "skin_rash", "nodal_skin_eruptions", "dischromic_patches", "red_spots_over_body", "blackheads", "pus_filled_pimples", "scurring", "skin_peeling", "silver_like_dusting", "small_dents_in_nails", "inflammatory_nails", "brittle_nails", "blister", "red_sore_around_nose", "yellow_crust_ooze", "bruising"]
+    },
+    {
+      "id": "neuro",
+      "name": "Head, eyes & nervous system",
+      "symptoms": ["headache", "dizziness", "spinning_movements", "loss_of_balance", "unsteadiness", "weakness_of_one_body_side", "slurred_speech", "altered_sensorium", "coma", "blurred_and_distorted_vision", "visual_disturbances", "pain_behind_the_eyes", "redness_of_eyes", "watering_from_eyes", "sunken_eyes"]
+    },
+    {
+      "id": "respiratory",
+      "name": "Nose, mouth, throat & breathing",
+      "symptoms": ["continuous_sneezing", "cough", "breathlessness", "phlegm", "throat_irritation", "sinus_pressure", "runny_nose", "congestion", "loss_of_smell", "patches_in_throat", "mucoid_sputum", "rusty_sputum", "blood_in_sputum", "ulcers_on_tongue", "drying_and_tingling_lips"]
+    },
+    {
+      "id": "cardio",
+      "name": "Heart & circulation",
+      "symptoms": ["chest_pain", "fast_heart_rate", "palpitations", "swollen_blood_vessels", "prominent_veins_on_calf", "swollen_legs"]
+    },
+    {
+      "id": "digestive",
+      "name": "Digestive system & liver",
+      "symptoms": ["stomach_pain", "acidity", "vomiting", "indigestion", "nausea", "loss_of_appetite", "constipation", "abdominal_pain", "belly_pain", "diarrhoea", "passage_of_gases", "swelling_of_stomach", "distention_of_abdomen", "stomach_bleeding", "bloody_stool", "pain_during_bowel_movements", "pain_in_anal_region", "irritation_in_anus", "yellowish_skin", "yellowing_of_eyes", "dark_urine", "yellow_urine", "acute_liver_failure"]
+    },
+    {
+      "id": "urinary",
+      "name": "Urinary & reproductive",
+      "symptoms": ["burning_micturition", "spotting_urination", "bladder_discomfort", "foul_smell_of_urine", "continuous_feel_of_urine", "polyuria", "abnormal_menstruation", "internal_itching"]
+    },
+    {
+      "id": "musculoskeletal",
+      "name": "Muscles, bones & joints",
+      "symptoms": ["joint_pain", "back_pain", "neck_pain", "knee_pain", "hip_joint_pain", "muscle_pain", "muscle_weakness", "muscle_wasting", "weakness_in_limbs", "stiff_neck", "swelling_joints", "movement_stiffness", "painful_walking", "cramps"]
+    },
+    {
+      "id": "mental",
+      "name": "Mood & concentration",
+      "symptoms": ["anxiety", "depression", "irritability", "mood_swings", "lack_of_concentration"]
+    },
+    {
+      "id": "history",
+      "name": "History & risk factors",
+      "symptoms": ["family_history", "history_of_alcohol_consumption", "receiving_blood_transfusion", "receiving_unsterile_injections", "extra_marital_contacts"]
+    }
+  ],
+  "label_overrides": {
+    "cold_hands_and_feets": "Cold hands and feet",
+    "swollen_extremeties": "Swollen extremities",
+    "dischromic_patches": "Discoloured skin patches",
+    "scurring": "Scarring",
+    "toxic_look_typhos": "Toxic look (typhos)",
+    "spotting_urination": "Spotting during urination",
+    "burning_micturition": "Burning on urination",
+    "continuous_feel_of_urine": "Constant urge to urinate",
+    "extra_marital_contacts": "Extra-marital sexual contacts",
+    "silver_like_dusting": "Silvery skin scaling",
+    "altered_sensorium": "Altered consciousness",
+    "diarrhoea": "Diarrhoea",
+    "polyuria": "Frequent urination (polyuria)",
+    "swelled_lymph_nodes": "Swollen lymph nodes",
+    "irregular_sugar_level": "Irregular blood sugar level",
+    "history_of_alcohol_consumption": "History of alcohol consumption",
+    "receiving_blood_transfusion": "Received blood transfusion",
+    "receiving_unsterile_injections": "Received unsterile injections",
+    "pus_filled_pimples": "Pus-filled pimples",
+    "nodal_skin_eruptions": "Nodular skin eruptions",
+    "fast_heart_rate": "Fast heart rate",
+    "acute_liver_failure": "Acute liver failure"
+  }
+}

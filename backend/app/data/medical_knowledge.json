@@ -1,0 +1,1588 @@
+{
+  "_meta": {
+    "purpose": "General educational information only. This file is NOT used by the Bayesian Network and has no effect on predictions.",
+    "disclaimer": "This information is general and educational. It is not medical advice, a diagnosis or a treatment plan. Always consult a qualified health professional about your own health.",
+    "sources_policy": "Summaries were written for this academic project from publicly available pages by WHO, NHS (UK) and MedlinePlus (U.S. National Library of Medicine). Each reference URL was checked to resolve (HTTP 200) and to match the topic by backend/tools/verify_knowledge_base.py. CDC pages were not used because they could not be retrieved automatically for verification. Readers should consult the linked source pages for complete and current information.",
+    "references_checked_on": "2026-12-04"
+  },
+  "diseases": [
+    {
+      "label": "(vertigo) Paroymsal Positional Vertigo",
+      "name": "Benign Paroxysmal Positional Vertigo (BPPV)",
+      "description": "A common inner-ear cause of vertigo: brief episodes of a spinning sensation triggered by changes in head position, such as rolling over in bed or looking up.",
+      "common_symptoms": [
+        "Spinning sensation (vertigo) when the head moves",
+        "Dizziness or light-headedness",
+        "Loss of balance or unsteadiness",
+        "Nausea and sometimes vomiting"
+      ],
+      "self_care": [
+        "Get up slowly and sit for a moment before standing",
+        "Avoid sudden head movements and positions that trigger symptoms",
+        "Take care to prevent falls, for example by using good lighting at night"
+      ],
+      "when_to_seek_care": [
+        "Vertigo keeps coming back or affects daily life",
+        "Vertigo does not settle within a few days"
+      ],
+      "warning_signs": [
+        "Vertigo with sudden weakness, numbness, double vision, slurred speech or severe headache - seek emergency care",
+        "Vertigo after a head injury"
+      ],
+      "references": [
+        {
+          "publisher": "MedlinePlus",
+          "title": "Benign positional vertigo",
+          "url": "https://medlineplus.gov/ency/article/001420.htm"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Vertigo",
+          "url": "https://www.nhs.uk/conditions/vertigo/"
+        }
+      ]
+    },
+    {
+      "label": "AIDS",
+      "name": "HIV / AIDS",
+      "description": "HIV is a virus that attacks the immune system. Without treatment it can progress to AIDS, the most advanced stage, in which the body becomes vulnerable to serious infections. Effective treatment allows people with HIV to live long, healthy lives.",
+      "common_symptoms": [
+        "Short flu-like illness a few weeks after infection (fever, sore throat, rash)",
+        "Often no symptoms for many years",
+        "Later: weight loss, fever, night sweats and recurring infections",
+        "Swollen glands (lymph nodes)"
+      ],
+      "self_care": [
+        "Get tested if you may have been exposed - testing is the only way to know",
+        "Use condoms and never share needles or injecting equipment",
+        "If diagnosed, take treatment exactly as prescribed and attend regular check-ups"
+      ],
+      "when_to_seek_care": [
+        "You think you may have been exposed to HIV - emergency post-exposure medication (PEP) must be started as soon as possible, ideally within 72 hours",
+        "You have symptoms of a long-lasting or unusual infection"
+      ],
+      "warning_signs": [
+        "Persistent unexplained weight loss, fever or diarrhoea",
+        "Severe or unusual infections"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "HIV and AIDS - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids"
+        },
+        {
+          "publisher": "NHS",
+          "title": "HIV and AIDS",
+          "url": "https://www.nhs.uk/conditions/hiv-and-aids/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "HIV",
+          "url": "https://medlineplus.gov/hiv.html"
+        }
+      ]
+    },
+    {
+      "label": "Acne",
+      "name": "Acne",
+      "description": "A common skin condition in which hair follicles become blocked with oil and dead skin, causing spots, mainly on the face, back and chest. It is most common in teenagers but can occur at any age.",
+      "common_symptoms": [
+        "Blackheads and whiteheads",
+        "Red, tender spots (papules) and pus-filled spots (pustules)",
+        "Larger painful lumps (nodules or cysts) in more severe cases",
+        "Scarring may develop"
+      ],
+      "self_care": [
+        "Wash affected areas gently, no more than twice a day",
+        "Do not squeeze or pick spots, as this can cause scarring",
+        "Use non-comedogenic (water-based) skincare and make-up",
+        "A pharmacist can advise about over-the-counter treatments for mild acne"
+      ],
+      "when_to_seek_care": [
+        "Acne is moderate or severe, or over-the-counter products have not helped",
+        "Acne is causing scarring or emotional distress"
+      ],
+      "warning_signs": [
+        "Large painful cysts or nodules",
+        "Acne that is causing low mood or anxiety"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Acne",
+          "url": "https://www.nhs.uk/conditions/acne/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Acne",
+          "url": "https://medlineplus.gov/acne.html"
+        }
+      ]
+    },
+    {
+      "label": "Alcoholic hepatitis",
+      "name": "Alcoholic Hepatitis (Alcohol-related Liver Disease)",
+      "description": "Inflammation and damage of the liver caused by drinking too much alcohol over a long period. It is part of alcohol-related liver disease, which can progress to cirrhosis.",
+      "common_symptoms": [
+        "Often no symptoms in early stages",
+        "Loss of appetite, nausea and weight loss",
+        "Yellowing of the skin and eyes (jaundice)",
+        "Swelling of the abdomen (ascites)",
+        "Tiredness"
+      ],
+      "self_care": [
+        "Stop or reduce drinking alcohol - seek support to do so safely",
+        "Eat a balanced diet",
+        "Do not stop drinking suddenly if you are dependent on alcohol without medical advice, because withdrawal can be dangerous"
+      ],
+      "when_to_seek_care": [
+        "You drink heavily and are worried about your liver",
+        "You develop symptoms of liver disease such as jaundice"
+      ],
+      "warning_signs": [
+        "Vomiting blood or passing black, tarry stools - seek emergency care",
+        "Confusion or extreme drowsiness",
+        "Rapidly worsening jaundice or abdominal swelling"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Alcohol-related liver disease (ARLD)",
+          "url": "https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Alcoholic liver disease",
+          "url": "https://medlineplus.gov/ency/article/000281.htm"
+        }
+      ]
+    },
+    {
+      "label": "Allergy",
+      "name": "Allergy",
+      "description": "An allergy is a reaction of the immune system to a usually harmless substance (allergen) such as pollen, dust mites, animal dander, certain foods or medicines.",
+      "common_symptoms": [
+        "Sneezing and an itchy, runny or blocked nose",
+        "Itchy, red, watering eyes",
+        "Itchy skin rash or hives",
+        "Wheezing, chest tightness or cough"
+      ],
+      "self_care": [
+        "Identify and avoid known triggers where possible",
+        "A pharmacist can advise about non-prescription allergy remedies",
+        "Keep a record of reactions to help identify triggers"
+      ],
+      "when_to_seek_care": [
+        "Symptoms are persistent or interfere with daily life",
+        "You suspect a food or medicine allergy"
+      ],
+      "warning_signs": [
+        "Swelling of the lips, tongue or throat - call emergency services",
+        "Difficulty breathing, wheezing, or feeling faint after exposure to a trigger (possible anaphylaxis) - call emergency services"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Allergies",
+          "url": "https://www.nhs.uk/conditions/allergies/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Allergy",
+          "url": "https://medlineplus.gov/allergy.html"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Anaphylaxis",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+        }
+      ]
+    },
+    {
+      "label": "Arthritis",
+      "name": "Arthritis",
+      "description": "Arthritis is a general term for conditions that cause pain and inflammation in the joints. The most common types are osteoarthritis and rheumatoid arthritis.",
+      "common_symptoms": [
+        "Joint pain and tenderness",
+        "Joint stiffness, especially in the morning",
+        "Swelling around the joints",
+        "Reduced range of movement"
+      ],
+      "self_care": [
+        "Stay physically active with gentle, regular exercise",
+        "Maintain a healthy weight to reduce stress on joints",
+        "Pace activities and rest when needed"
+      ],
+      "when_to_seek_care": [
+        "Persistent joint pain, stiffness or swelling",
+        "Symptoms limit daily activities"
+      ],
+      "warning_signs": [
+        "A hot, red, very painful and swollen joint, especially with fever - seek urgent care",
+        "Sudden inability to use a joint"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Arthritis",
+          "url": "https://www.nhs.uk/conditions/arthritis/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Arthritis",
+          "url": "https://medlineplus.gov/arthritis.html"
+        }
+      ]
+    },
+    {
+      "label": "Bronchial Asthma",
+      "name": "Asthma",
+      "description": "A long-term condition affecting the airways of the lungs. The airways become inflamed and narrowed, making breathing difficult, often in episodes triggered by allergens, infections, exercise or cold air.",
+      "common_symptoms": [
+        "Wheezing (a whistling sound when breathing)",
+        "Shortness of breath",
+        "A tight chest",
+        "Coughing, often worse at night"
+      ],
+      "self_care": [
+        "Follow your personal asthma action plan and use inhalers as prescribed",
+        "Learn and avoid your triggers",
+        "Do not smoke and avoid smoky environments",
+        "Attend regular asthma reviews"
+      ],
+      "when_to_seek_care": [
+        "You think you have asthma - it needs proper assessment",
+        "Symptoms are getting worse or you need your reliever inhaler more often"
+      ],
+      "warning_signs": [
+        "Too breathless to speak, eat or sleep - call emergency services",
+        "Blue or grey lips or fingertips",
+        "Reliever inhaler not helping"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Asthma - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/asthma"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Asthma",
+          "url": "https://www.nhs.uk/conditions/asthma/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Asthma",
+          "url": "https://medlineplus.gov/asthma.html"
+        }
+      ]
+    },
+    {
+      "label": "Cervical spondylosis",
+      "name": "Cervical Spondylosis",
+      "description": "Age-related wear and tear of the bones, discs and joints of the neck. It is very common and often causes no symptoms, but can cause neck pain and stiffness.",
+      "common_symptoms": [
+        "Neck pain and stiffness",
+        "Headaches that start in the neck",
+        "Pain spreading to the shoulder or arm",
+        "Numbness, tingling or weakness in the arms or hands if nerves are affected"
+      ],
+      "self_care": [
+        "Stay active and do gentle neck exercises",
+        "Maintain good posture when sitting and working",
+        "Use a supportive pillow"
+      ],
+      "when_to_seek_care": [
+        "Neck pain does not improve after a few weeks",
+        "Pain or tingling spreads into the arms"
+      ],
+      "warning_signs": [
+        "Loss of coordination, difficulty walking, or loss of bladder or bowel control - seek urgent care",
+        "Weakness in the arms or legs"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Cervical spondylosis",
+          "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Cervical spondylosis",
+          "url": "https://medlineplus.gov/ency/article/000436.htm"
+        }
+      ]
+    },
+    {
+      "label": "Chicken pox",
+      "name": "Chickenpox",
+      "description": "A common, highly contagious illness caused by the varicella-zoster virus, causing an itchy spotty rash. It is usually mild in children but can be more serious in adults, pregnant women and people with weakened immunity.",
+      "common_symptoms": [
+        "Itchy red spots that turn into fluid-filled blisters, then scab over",
+        "Fever (high temperature)",
+        "Tiredness and feeling generally unwell",
+        "Loss of appetite and headache"
+      ],
+      "self_care": [
+        "Rest and drink plenty of fluids",
+        "Use cooling creams or gels and keep fingernails short to reduce scratching",
+        "Stay away from school, work and vulnerable people until all spots have crusted over"
+      ],
+      "when_to_seek_care": [
+        "You are pregnant, an adult, or have a weakened immune system and have chickenpox or have been exposed",
+        "A newborn baby has chickenpox"
+      ],
+      "warning_signs": [
+        "Blisters that become red, hot or painful (possible infection)",
+        "Chest pain or difficulty breathing - seek urgent care",
+        "Severe headache, stiff neck, confusion or drowsiness"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Chickenpox",
+          "url": "https://www.nhs.uk/conditions/chickenpox/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Chickenpox",
+          "url": "https://medlineplus.gov/chickenpox.html"
+        }
+      ]
+    },
+    {
+      "label": "Chronic cholestasis",
+      "name": "Cholestasis",
+      "description": "Cholestasis is a reduction or stoppage of bile flow from the liver. It can be caused by liver disease, blockage of the bile ducts (for example by gallstones), some medicines, or pregnancy.",
+      "common_symptoms": [
+        "Itching",
+        "Yellowing of the skin and eyes (jaundice)",
+        "Dark urine",
+        "Pale or clay-coloured stools",
+        "Abdominal pain"
+      ],
+      "self_care": [
+        "Follow medical advice about the underlying cause",
+        "Avoid alcohol and do not start new medicines or supplements without advice"
+      ],
+      "when_to_seek_care": [
+        "You develop jaundice, dark urine or pale stools",
+        "Persistent unexplained itching"
+      ],
+      "warning_signs": [
+        "Jaundice with fever and severe abdominal pain - seek urgent care",
+        "Confusion or drowsiness"
+      ],
+      "references": [
+        {
+          "publisher": "MedlinePlus",
+          "title": "Cholestasis",
+          "url": "https://medlineplus.gov/ency/article/000215.htm"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Jaundice",
+          "url": "https://medlineplus.gov/jaundice.html"
+        }
+      ]
+    },
+    {
+      "label": "Common Cold",
+      "name": "Common Cold",
+      "description": "A mild viral infection of the nose, throat and sinuses. It usually gets better on its own within about 1 to 2 weeks.",
+      "common_symptoms": [
+        "Blocked or runny nose",
+        "Sore throat",
+        "Sneezing",
+        "Cough",
+        "Headache, muscle aches and mild fever"
+      ],
+      "self_care": [
+        "Rest and sleep",
+        "Drink plenty of fluids",
+        "Wash hands often and use tissues to stop the spread",
+        "A pharmacist can advise on remedies to ease symptoms"
+      ],
+      "when_to_seek_care": [
+        "Symptoms last more than 3 weeks or suddenly get worse",
+        "You have a long-term condition or weakened immune system"
+      ],
+      "warning_signs": [
+        "Breathing difficulties or chest pain - seek urgent care",
+        "High fever with a stiff neck, rash or confusion"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Common cold",
+          "url": "https://www.nhs.uk/conditions/common-cold/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Common Cold",
+          "url": "https://medlineplus.gov/commoncold.html"
+        }
+      ]
+    },
+    {
+      "label": "Dengue",
+      "name": "Dengue",
+      "description": "A viral infection spread by Aedes mosquitoes, common in tropical and subtropical regions. Most cases are mild, but some develop severe dengue, which can be life-threatening.",
+      "common_symptoms": [
+        "High fever",
+        "Severe headache and pain behind the eyes",
+        "Muscle and joint pain",
+        "Nausea and vomiting",
+        "Skin rash"
+      ],
+      "self_care": [
+        "Rest and drink plenty of fluids",
+        "Prevent mosquito bites with repellent, long clothing and nets",
+        "Avoid medicines such as aspirin or ibuprofen unless advised by a doctor, as they can increase bleeding risk; paracetamol is commonly advised for fever"
+      ],
+      "when_to_seek_care": [
+        "Fever during or after travel to an area where dengue occurs",
+        "Symptoms of dengue in an infant, older person or someone with other illnesses"
+      ],
+      "warning_signs": [
+        "Severe abdominal pain or persistent vomiting - seek emergency care",
+        "Bleeding gums or nose, blood in vomit or stools",
+        "Rapid breathing, restlessness or extreme tiredness"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Dengue and severe dengue - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Dengue",
+          "url": "https://www.nhs.uk/conditions/dengue/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Dengue",
+          "url": "https://medlineplus.gov/dengue.html"
+        }
+      ]
+    },
+    {
+      "label": "Diabetes",
+      "name": "Diabetes",
+      "description": "A long-term condition in which blood glucose (sugar) levels are too high, because the body does not produce enough insulin or cannot use it effectively. The main types are type 1 and type 2.",
+      "common_symptoms": [
+        "Feeling very thirsty",
+        "Urinating more often than usual, particularly at night",
+        "Feeling very tired",
+        "Unexplained weight loss",
+        "Blurred vision",
+        "Cuts or wounds that heal slowly"
+      ],
+      "self_care": [
+        "Eat a healthy, balanced diet and limit sugary foods and drinks",
+        "Be physically active and maintain a healthy weight",
+        "If diagnosed, follow your care plan, monitor as advised and attend regular check-ups"
+      ],
+      "when_to_seek_care": [
+        "You have symptoms of diabetes",
+        "You are at higher risk (for example family history or overweight) and want to be checked"
+      ],
+      "warning_signs": [
+        "Vomiting, deep or fast breathing, confusion, or fruity-smelling breath - seek emergency care",
+        "Very low blood sugar with confusion or loss of consciousness"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Diabetes - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Diabetes",
+          "url": "https://www.nhs.uk/conditions/diabetes/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Diabetes",
+          "url": "https://medlineplus.gov/diabetes.html"
+        }
+      ]
+    },
+    {
+      "label": "Dimorphic hemmorhoids(piles)",
+      "name": "Haemorrhoids (Piles)",
+      "description": "Swollen blood vessels in and around the anus and lower rectum. They are common and often get better on their own within a few days.",
+      "common_symptoms": [
+        "Bright red blood after a bowel movement",
+        "Itchy anus",
+        "Lumps around the anus",
+        "Pain or discomfort around the anus",
+        "Mucus in underwear or on toilet paper"
+      ],
+      "self_care": [
+        "Eat plenty of fibre and drink lots of fluids to keep stools soft",
+        "Do not strain when going to the toilet",
+        "Keep the area clean and dry",
+        "A pharmacist can advise about creams to ease symptoms"
+      ],
+      "when_to_seek_care": [
+        "Symptoms do not improve after about 7 days of self-care",
+        "Piles keep coming back"
+      ],
+      "warning_signs": [
+        "Heavy bleeding or bleeding that does not stop - seek urgent care",
+        "Black or dark stools",
+        "Severe pain with a high temperature"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Piles (haemorrhoids)",
+          "url": "https://www.nhs.uk/conditions/piles-haemorrhoids/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hemorrhoids",
+          "url": "https://medlineplus.gov/hemorrhoids.html"
+        }
+      ]
+    },
+    {
+      "label": "Drug Reaction",
+      "name": "Adverse Drug Reaction / Drug Allergy",
+      "description": "An unwanted reaction to a medicine. Some are side effects, while drug allergies are reactions of the immune system to a medicine and can range from a mild rash to life-threatening anaphylaxis.",
+      "common_symptoms": [
+        "Skin rash or hives",
+        "Itching",
+        "Swelling",
+        "Wheezing or shortness of breath"
+      ],
+      "self_care": [
+        "Do not stop a prescribed medicine without talking to a health professional, unless you are having a severe reaction",
+        "Keep a record of medicines that have caused reactions and tell every health professional who treats you"
+      ],
+      "when_to_seek_care": [
+        "You develop a rash or other new symptoms after starting a medicine",
+        "You think you may be allergic to a medicine"
+      ],
+      "warning_signs": [
+        "Swelling of the face, lips or tongue, or difficulty breathing - call emergency services",
+        "Blistering or peeling skin, or sores in the mouth or eyes - seek emergency care"
+      ],
+      "references": [
+        {
+          "publisher": "MedlinePlus",
+          "title": "Drug allergies",
+          "url": "https://medlineplus.gov/ency/article/000819.htm"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Anaphylaxis",
+          "url": "https://www.nhs.uk/conditions/anaphylaxis/"
+        }
+      ]
+    },
+    {
+      "label": "Fungal infection",
+      "name": "Fungal Skin Infection",
+      "description": "Fungi can infect the skin, nails and other parts of the body. Common skin examples include ringworm, athlete's foot and fungal nail infections. They are usually not serious but can be persistent.",
+      "common_symptoms": [
+        "Itchy skin",
+        "Red, scaly or ring-shaped rash",
+        "Rash that may be dry, scaly or swollen",
+        "Discoloured or thickened nails"
+      ],
+      "self_care": [
+        "Keep skin clean and dry, especially skin folds and between the toes",
+        "Do not share towels, clothing or shoes",
+        "A pharmacist can recommend antifungal creams for common skin infections"
+      ],
+      "when_to_seek_care": [
+        "The infection does not improve after treatment from a pharmacy",
+        "It is widespread, or you have diabetes or a weakened immune system"
+      ],
+      "warning_signs": [
+        "Skin becomes hot, swollen and painful, or you develop a fever",
+        "Infection spreading quickly"
+      ],
+      "references": [
+        {
+          "publisher": "MedlinePlus",
+          "title": "Fungal Infections",
+          "url": "https://medlineplus.gov/fungalinfections.html"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Ringworm",
+          "url": "https://www.nhs.uk/conditions/ringworm/"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Fungal nail infection",
+          "url": "https://www.nhs.uk/conditions/fungal-nail-infection/"
+        }
+      ]
+    },
+    {
+      "label": "GERD",
+      "name": "Gastro-oesophageal Reflux Disease (GERD)",
+      "description": "A condition in which stomach acid frequently flows back up into the food pipe (oesophagus), causing heartburn and irritation.",
+      "common_symptoms": [
+        "Heartburn (burning feeling in the chest)",
+        "Acid or sour taste in the mouth",
+        "Cough or hoarseness",
+        "Feeling sick or bloated",
+        "Difficulty swallowing"
+      ],
+      "self_care": [
+        "Eat smaller, more frequent meals and avoid eating within 3 to 4 hours of bedtime",
+        "Raise the head of the bed",
+        "Lose weight if overweight, stop smoking and cut down on alcohol",
+        "Identify and avoid foods that make symptoms worse"
+      ],
+      "when_to_seek_care": [
+        "Heartburn most days for 3 weeks or more",
+        "Self-care and pharmacy remedies are not helping"
+      ],
+      "warning_signs": [
+        "Difficulty swallowing or food getting stuck",
+        "Vomiting blood or black stools - seek urgent care",
+        "Unexplained weight loss",
+        "Chest pain that could be heart-related - call emergency services"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Heartburn and acid reflux",
+          "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "GERD",
+          "url": "https://medlineplus.gov/gerd.html"
+        }
+      ]
+    },
+    {
+      "label": "Gastroenteritis",
+      "name": "Gastroenteritis",
+      "description": "Inflammation of the stomach and intestines, usually caused by a viral or bacterial infection, leading to diarrhoea and vomiting. It usually improves within a few days.",
+      "common_symptoms": [
+        "Diarrhoea",
+        "Vomiting and nausea",
+        "Stomach cramps",
+        "Mild fever"
+      ],
+      "self_care": [
+        "Drink plenty of fluids, taking small sips if you feel sick",
+        "Rest at home",
+        "Wash hands with soap and water and avoid preparing food for others",
+        "Stay off school or work until 48 hours after the last episode of diarrhoea or vomiting"
+      ],
+      "when_to_seek_care": [
+        "Symptoms do not improve after a few days",
+        "Signs of dehydration, or a baby or vulnerable person is affected"
+      ],
+      "warning_signs": [
+        "Blood in vomit or diarrhoea - seek urgent care",
+        "Signs of severe dehydration such as passing little or no urine, or confusion",
+        "Severe abdominal pain"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Diarrhoea and vomiting",
+          "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Viral gastroenteritis (stomach flu)",
+          "url": "https://medlineplus.gov/ency/article/000252.htm"
+        }
+      ]
+    },
+    {
+      "label": "Heart attack",
+      "name": "Heart Attack",
+      "description": "A medical emergency in which the blood supply to part of the heart muscle is suddenly blocked, usually by a blood clot. It needs immediate treatment.",
+      "common_symptoms": [
+        "Chest pain - pressure, tightness or squeezing",
+        "Pain spreading to the arms, jaw, neck or back",
+        "Shortness of breath",
+        "Sweating",
+        "Feeling sick or light-headed"
+      ],
+      "self_care": [
+        "A suspected heart attack is not something to manage at home - call emergency services immediately",
+        "Long-term risk can be reduced by not smoking, regular activity, a healthy diet and managing blood pressure"
+      ],
+      "when_to_seek_care": [
+        "Any suspected heart attack - call emergency services immediately"
+      ],
+      "warning_signs": [
+        "Chest pain lasting more than a few minutes - call emergency services",
+        "Chest pain with breathlessness, sweating or nausea",
+        "Collapse"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Heart attack",
+          "url": "https://www.nhs.uk/conditions/heart-attack/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Heart Attack",
+          "url": "https://medlineplus.gov/heartattack.html"
+        }
+      ]
+    },
+    {
+      "label": "Hepatitis B",
+      "name": "Hepatitis B",
+      "description": "A liver infection caused by the hepatitis B virus, spread through blood and other body fluids. It can be short-term (acute) or become a long-term (chronic) infection that may lead to cirrhosis or liver cancer. A vaccine is available.",
+      "common_symptoms": [
+        "Often no symptoms",
+        "Tiredness",
+        "Loss of appetite, nausea and vomiting",
+        "Abdominal pain",
+        "Dark urine",
+        "Yellowing of the skin and eyes (jaundice)"
+      ],
+      "self_care": [
+        "Get vaccinated if you are at risk",
+        "Do not share needles, razors or toothbrushes; use condoms",
+        "If infected, avoid alcohol and attend regular follow-up"
+      ],
+      "when_to_seek_care": [
+        "You think you have been exposed - treatment soon after exposure can help prevent infection",
+        "You have symptoms of hepatitis"
+      ],
+      "warning_signs": [
+        "Severe jaundice, confusion or drowsiness - seek urgent care",
+        "Swelling of the abdomen or vomiting blood"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Hepatitis B - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Hepatitis B",
+          "url": "https://www.nhs.uk/conditions/hepatitis-b/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hepatitis B",
+          "url": "https://medlineplus.gov/hepatitisb.html"
+        }
+      ]
+    },
+    {
+      "label": "Hepatitis C",
+      "name": "Hepatitis C",
+      "description": "A liver infection caused by the hepatitis C virus, mainly spread through blood. Many people have no symptoms for years. Effective antiviral medicines can cure most infections.",
+      "common_symptoms": [
+        "Often no symptoms for many years",
+        "Tiredness",
+        "Loss of appetite and nausea",
+        "Abdominal pain",
+        "Yellowing of the skin and eyes (jaundice)"
+      ],
+      "self_care": [
+        "Never share needles, razors or toothbrushes",
+        "Get tested if you have ever been at risk",
+        "If infected, avoid alcohol and follow treatment advice"
+      ],
+      "when_to_seek_care": [
+        "You have ever been at risk of infection - testing is simple",
+        "You have symptoms of liver disease"
+      ],
+      "warning_signs": [
+        "Jaundice, confusion, or swelling of the abdomen - seek urgent care",
+        "Vomiting blood or black stools"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Hepatitis C - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Hepatitis C",
+          "url": "https://www.nhs.uk/conditions/hepatitis-c/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hepatitis C",
+          "url": "https://medlineplus.gov/hepatitisc.html"
+        }
+      ]
+    },
+    {
+      "label": "Hepatitis D",
+      "name": "Hepatitis D",
+      "description": "A liver infection caused by the hepatitis D virus, which can only infect people who also have hepatitis B. Co-infection can cause more severe liver disease. Hepatitis B vaccination also protects against hepatitis D.",
+      "common_symptoms": [
+        "Fatigue",
+        "Loss of appetite, nausea and vomiting",
+        "Abdominal pain",
+        "Dark urine",
+        "Yellowing of the skin and eyes (jaundice)"
+      ],
+      "self_care": [
+        "Hepatitis B vaccination prevents hepatitis D infection",
+        "Do not share needles or personal items that may carry blood",
+        "If infected, avoid alcohol and attend specialist follow-up"
+      ],
+      "when_to_seek_care": [
+        "You have hepatitis B and develop new symptoms",
+        "You have symptoms of hepatitis"
+      ],
+      "warning_signs": [
+        "Severe jaundice, confusion or drowsiness - seek urgent care"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Hepatitis D - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-d"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hepatitis",
+          "url": "https://medlineplus.gov/hepatitis.html"
+        }
+      ]
+    },
+    {
+      "label": "Hepatitis E",
+      "name": "Hepatitis E",
+      "description": "A liver infection caused by the hepatitis E virus, mainly spread through contaminated drinking water (or undercooked meat in some regions). It usually clears on its own but can be severe in pregnancy.",
+      "common_symptoms": [
+        "Mild fever",
+        "Tiredness and loss of appetite",
+        "Nausea and vomiting",
+        "Abdominal pain",
+        "Dark urine",
+        "Yellowing of the skin and eyes (jaundice)"
+      ],
+      "self_care": [
+        "Drink safe water and practise good hand hygiene",
+        "Cook meat thoroughly",
+        "Rest and drink fluids if infected, and avoid alcohol"
+      ],
+      "when_to_seek_care": [
+        "You develop jaundice",
+        "You are pregnant and have symptoms of hepatitis"
+      ],
+      "warning_signs": [
+        "Confusion, drowsiness or severe jaundice - seek urgent care",
+        "Bleeding"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Hepatitis E - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-e"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Hepatitis",
+          "url": "https://www.nhs.uk/conditions/hepatitis/"
+        }
+      ]
+    },
+    {
+      "label": "Hypertension",
+      "name": "Hypertension (High Blood Pressure)",
+      "description": "Persistently raised blood pressure. It rarely causes symptoms, but increases the risk of heart attack, stroke and kidney disease. The only way to know is to have it measured.",
+      "common_symptoms": [
+        "Usually no symptoms",
+        "Occasionally headaches",
+        "Blurred vision",
+        "Chest pain or dizziness in some cases"
+      ],
+      "self_care": [
+        "Have your blood pressure checked regularly",
+        "Reduce salt, eat a healthy diet and stay active",
+        "Limit alcohol, stop smoking and keep a healthy weight",
+        "If prescribed medicine, take it as directed"
+      ],
+      "when_to_seek_care": [
+        "You have not had your blood pressure checked recently, especially over age 40",
+        "Home readings are consistently high"
+      ],
+      "warning_signs": [
+        "Very high readings with severe headache, chest pain, breathlessness or vision changes - seek emergency care",
+        "Signs of stroke such as face drooping, arm weakness or slurred speech - call emergency services"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Hypertension - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+        },
+        {
+          "publisher": "NHS",
+          "title": "High blood pressure",
+          "url": "https://www.nhs.uk/conditions/high-blood-pressure/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "High Blood Pressure",
+          "url": "https://medlineplus.gov/highbloodpressure.html"
+        }
+      ]
+    },
+    {
+      "label": "Hyperthyroidism",
+      "name": "Hyperthyroidism (Overactive Thyroid)",
+      "description": "A condition in which the thyroid gland produces too much thyroid hormone, speeding up many body processes.",
+      "common_symptoms": [
+        "Nervousness, anxiety and irritability",
+        "Weight loss",
+        "Fast or irregular heartbeat (palpitations)",
+        "Sensitivity to heat",
+        "Tiredness and muscle weakness",
+        "Swelling in the neck (goitre)"
+      ],
+      "self_care": [
+        "Attend medical review - the condition needs diagnosis with a blood test",
+        "Follow the treatment plan agreed with your doctor"
+      ],
+      "when_to_seek_care": [
+        "You have symptoms of an overactive thyroid"
+      ],
+      "warning_signs": [
+        "Very fast heartbeat, high fever, confusion or agitation - seek emergency care"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Overactive thyroid (hyperthyroidism)",
+          "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hyperthyroidism",
+          "url": "https://medlineplus.gov/hyperthyroidism.html"
+        }
+      ]
+    },
+    {
+      "label": "Hypoglycemia",
+      "name": "Hypoglycaemia (Low Blood Sugar)",
+      "description": "A blood sugar level that is too low. It mainly affects people with diabetes, especially those taking insulin or certain diabetes medicines, and needs prompt treatment.",
+      "common_symptoms": [
+        "Sweating",
+        "Shaking",
+        "Hunger",
+        "Fast or pounding heartbeat",
+        "Dizziness",
+        "Irritability or anxiety",
+        "Blurred vision"
+      ],
+      "self_care": [
+        "If you have diabetes, follow your personal plan for treating a low blood sugar promptly",
+        "Eat regularly and carry a quick source of sugar if you are at risk"
+      ],
+      "when_to_seek_care": [
+        "You have frequent episodes of low blood sugar",
+        "You have symptoms of hypoglycaemia without having diabetes"
+      ],
+      "warning_signs": [
+        "Confusion, unusual behaviour, seizures or loss of consciousness - call emergency services"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Low blood sugar (hypoglycaemia)",
+          "url": "https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hypoglycemia",
+          "url": "https://medlineplus.gov/hypoglycemia.html"
+        }
+      ]
+    },
+    {
+      "label": "Hypothyroidism",
+      "name": "Hypothyroidism (Underactive Thyroid)",
+      "description": "A condition in which the thyroid gland does not produce enough thyroid hormone, slowing down many body processes. It develops slowly and is diagnosed with a blood test.",
+      "common_symptoms": [
+        "Tiredness",
+        "Weight gain",
+        "Feeling cold",
+        "Dry skin and dry hair",
+        "Constipation",
+        "Depression",
+        "Muscle aches"
+      ],
+      "self_care": [
+        "See a doctor for a blood test if you have symptoms",
+        "If diagnosed, take treatment as prescribed and attend regular blood tests"
+      ],
+      "when_to_seek_care": [
+        "You have symptoms of an underactive thyroid"
+      ],
+      "warning_signs": [
+        "Extreme drowsiness, confusion or very low body temperature - seek emergency care"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Underactive thyroid (hypothyroidism)",
+          "url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hypothyroidism",
+          "url": "https://medlineplus.gov/hypothyroidism.html"
+        }
+      ]
+    },
+    {
+      "label": "Impetigo",
+      "name": "Impetigo",
+      "description": "A common, contagious bacterial skin infection, most frequent in young children, causing sores that burst and leave golden-brown crusts.",
+      "common_symptoms": [
+        "Red sores or blisters, often around the nose and mouth",
+        "Sores burst and leave golden-brown crusts",
+        "Sores that can be itchy and sometimes painful"
+      ],
+      "self_care": [
+        "Do not touch or scratch the sores",
+        "Wash hands often and do not share towels or flannels",
+        "Stay away from school or work until the sores have crusted over or as advised after starting treatment"
+      ],
+      "when_to_seek_care": [
+        "You think you or your child has impetigo - it usually needs treatment",
+        "Sores keep coming back"
+      ],
+      "warning_signs": [
+        "Spreading redness, swelling or pain, or a high temperature",
+        "Feeling very unwell"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Impetigo",
+          "url": "https://www.nhs.uk/conditions/impetigo/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Impetigo",
+          "url": "https://medlineplus.gov/impetigo.html"
+        }
+      ]
+    },
+    {
+      "label": "Jaundice",
+      "name": "Jaundice",
+      "description": "Yellowing of the skin and whites of the eyes caused by a build-up of bilirubin. In adults it is a sign of an underlying problem with the liver, gallbladder, pancreas or blood.",
+      "common_symptoms": [
+        "Yellow skin and whites of the eyes",
+        "Dark urine",
+        "Pale stools (paler poo than usual)",
+        "Itchy skin"
+      ],
+      "self_care": [
+        "Jaundice needs medical assessment to find the cause",
+        "Avoid alcohol until you have been assessed"
+      ],
+      "when_to_seek_care": [
+        "Any new jaundice in an adult or older child"
+      ],
+      "warning_signs": [
+        "Jaundice with high fever, severe abdominal pain, confusion or drowsiness - seek emergency care"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Jaundice",
+          "url": "https://www.nhs.uk/conditions/jaundice/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Jaundice",
+          "url": "https://medlineplus.gov/jaundice.html"
+        }
+      ]
+    },
+    {
+      "label": "Malaria",
+      "name": "Malaria",
+      "description": "A life-threatening disease caused by Plasmodium parasites spread by infected mosquitoes. It is preventable and curable with prompt diagnosis and treatment.",
+      "common_symptoms": [
+        "Fever",
+        "Chills and shivering",
+        "Headache",
+        "Sweats",
+        "Muscle aches",
+        "Nausea, vomiting and diarrhoea"
+      ],
+      "self_care": [
+        "Before travelling to a malaria area, get advice on preventive tablets",
+        "Use insect repellent, long clothing and bed nets",
+        "Malaria cannot be managed at home - urgent testing is needed if you have symptoms"
+      ],
+      "when_to_seek_care": [
+        "Fever during or up to a year after travel to an area where malaria occurs - seek medical help urgently"
+      ],
+      "warning_signs": [
+        "Confusion, drowsiness or seizures - seek emergency care",
+        "Difficulty breathing",
+        "Yellowing of skin or eyes, or dark urine"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Malaria - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Malaria",
+          "url": "https://www.nhs.uk/conditions/malaria/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Malaria",
+          "url": "https://medlineplus.gov/malaria.html"
+        }
+      ]
+    },
+    {
+      "label": "Migraine",
+      "name": "Migraine",
+      "description": "A common condition causing moderate or severe headaches, usually a throbbing pain on one side of the head, often with other symptoms such as nausea and sensitivity to light.",
+      "common_symptoms": [
+        "Throbbing headache, often on one side",
+        "Nausea and vomiting",
+        "Sensitivity to light or sound",
+        "Visual disturbances (aura) such as flashing lights"
+      ],
+      "self_care": [
+        "Rest in a quiet, dark room during an attack",
+        "Keep a diary to identify triggers",
+        "Keep regular sleep and meal patterns and stay hydrated"
+      ],
+      "when_to_seek_care": [
+        "Frequent or severe migraines",
+        "Headaches that are not relieved by pharmacy remedies"
+      ],
+      "warning_signs": [
+        "Sudden, extremely severe headache - seek emergency care",
+        "Headache with weakness, slurred speech, confusion, high fever or stiff neck - call emergency services"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Migraine",
+          "url": "https://www.nhs.uk/conditions/migraine/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Migraine",
+          "url": "https://medlineplus.gov/migraine.html"
+        }
+      ]
+    },
+    {
+      "label": "Osteoarthristis",
+      "name": "Osteoarthritis",
+      "description": "The most common type of arthritis, in which the joints become painful and stiff. It most often affects the knees, hips and small joints of the hands.",
+      "common_symptoms": [
+        "Joint pain",
+        "Joint stiffness",
+        "Swelling",
+        "Reduced movement",
+        "A grating or crackling sound when moving the joint"
+      ],
+      "self_care": [
+        "Exercise regularly, including strengthening exercises",
+        "Lose weight if overweight",
+        "Wear supportive footwear and use walking aids if helpful"
+      ],
+      "when_to_seek_care": [
+        "Persistent joint pain or stiffness",
+        "Symptoms affect daily activities"
+      ],
+      "warning_signs": [
+        "A suddenly hot, red, swollen joint with fever - seek urgent care"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Osteoarthritis",
+          "url": "https://www.nhs.uk/conditions/osteoarthritis/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Osteoarthritis",
+          "url": "https://medlineplus.gov/osteoarthritis.html"
+        }
+      ]
+    },
+    {
+      "label": "Paralysis (brain hemorrhage)",
+      "name": "Stroke / Brain Haemorrhage",
+      "description": "A stroke happens when blood supply to part of the brain is cut off, either by a blockage or by bleeding in or around the brain (haemorrhagic stroke). It is a medical emergency and can cause paralysis.",
+      "common_symptoms": [
+        "Face drooping on one side",
+        "Weakness or numbness in one arm or one side of the body",
+        "Slurred speech or difficulty speaking",
+        "Sudden confusion, vision problems or loss of balance",
+        "Sudden severe headache"
+      ],
+      "self_care": [
+        "A suspected stroke cannot be managed at home - call emergency services immediately",
+        "Long-term risk can be reduced by controlling blood pressure, not smoking and staying active"
+      ],
+      "when_to_seek_care": [
+        "Any sign of stroke - call emergency services immediately (remember FAST: Face, Arms, Speech, Time)"
+      ],
+      "warning_signs": [
+        "Sudden weakness of one side of the body - call emergency services",
+        "Sudden, very severe headache - call emergency services",
+        "Loss of consciousness"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Stroke",
+          "url": "https://www.nhs.uk/conditions/stroke/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Stroke",
+          "url": "https://medlineplus.gov/stroke.html"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Subarachnoid haemorrhage",
+          "url": "https://www.nhs.uk/conditions/subarachnoid-haemorrhage/"
+        }
+      ]
+    },
+    {
+      "label": "Peptic ulcer diseae",
+      "name": "Peptic (Stomach) Ulcer",
+      "description": "An open sore in the lining of the stomach or the first part of the small intestine. Common causes are Helicobacter pylori infection and regular use of anti-inflammatory painkillers.",
+      "common_symptoms": [
+        "Burning or gnawing pain in the upper abdomen",
+        "Indigestion",
+        "Heartburn",
+        "Feeling sick",
+        "Bloating"
+      ],
+      "self_care": [
+        "Avoid smoking and reduce alcohol",
+        "Speak to a pharmacist or doctor before using anti-inflammatory painkillers"
+      ],
+      "when_to_seek_care": [
+        "You think you have a stomach ulcer",
+        "Indigestion that keeps coming back"
+      ],
+      "warning_signs": [
+        "Vomiting blood or material that looks like coffee grounds - seek emergency care",
+        "Black, tarry stools",
+        "Sudden, sharp abdominal pain that gets worse"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Stomach ulcer",
+          "url": "https://www.nhs.uk/conditions/stomach-ulcer/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Peptic Ulcer",
+          "url": "https://medlineplus.gov/pepticulcer.html"
+        }
+      ]
+    },
+    {
+      "label": "Pneumonia",
+      "name": "Pneumonia",
+      "description": "Inflammation of the tissue in one or both lungs, usually caused by a bacterial or viral infection. It can be serious, especially in young children, older adults and people with other health problems.",
+      "common_symptoms": [
+        "Cough, which may produce yellow, green or bloody mucus",
+        "Difficulty breathing or shortness of breath",
+        "High temperature (fever) and shivering",
+        "Chest pain",
+        "Fast heartbeat",
+        "Feeling generally unwell"
+      ],
+      "self_care": [
+        "Rest and drink plenty of fluids",
+        "Do not smoke",
+        "Complete any treatment prescribed by a doctor"
+      ],
+      "when_to_seek_care": [
+        "You have a cough with breathing difficulty or fever",
+        "Symptoms are not improving"
+      ],
+      "warning_signs": [
+        "Severe difficulty breathing - call emergency services",
+        "Blue lips or confusion",
+        "Coughing up blood"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Pneumonia",
+          "url": "https://www.nhs.uk/conditions/pneumonia/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Pneumonia",
+          "url": "https://medlineplus.gov/pneumonia.html"
+        }
+      ]
+    },
+    {
+      "label": "Psoriasis",
+      "name": "Psoriasis",
+      "description": "A long-term skin condition that causes flaky, scaly patches of skin, often on the elbows, knees, scalp and lower back. It tends to come and go in flare-ups and is not contagious.",
+      "common_symptoms": [
+        "Red or darker, flaky patches of skin covered with silvery scales",
+        "Patches that may be itchy or sore",
+        "Pitted, discoloured or thickened nails",
+        "Joint pain or swelling in some people (psoriatic arthritis)"
+      ],
+      "self_care": [
+        "Moisturise the skin regularly",
+        "Identify triggers such as stress or smoking",
+        "Follow the treatment plan agreed with your doctor"
+      ],
+      "when_to_seek_care": [
+        "You think you have psoriasis",
+        "Psoriasis is affecting your quality of life or joints are painful"
+      ],
+      "warning_signs": [
+        "Widespread red, inflamed or pus-filled skin with fever or feeling unwell - seek urgent care"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Psoriasis",
+          "url": "https://www.nhs.uk/conditions/psoriasis/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Psoriasis",
+          "url": "https://medlineplus.gov/psoriasis.html"
+        }
+      ]
+    },
+    {
+      "label": "Tuberculosis",
+      "name": "Tuberculosis (TB)",
+      "description": "A bacterial infection spread through the air that mainly affects the lungs. It is curable with a full course of antibiotic treatment.",
+      "common_symptoms": [
+        "A cough lasting more than 3 weeks, possibly bringing up blood or mucus",
+        "Fever and night sweats",
+        "Weight loss and loss of appetite",
+        "Tiredness",
+        "Chest pain"
+      ],
+      "self_care": [
+        "If diagnosed, complete the full course of treatment exactly as prescribed",
+        "Cover your mouth when coughing and keep rooms ventilated while infectious"
+      ],
+      "when_to_seek_care": [
+        "A cough lasting more than 3 weeks",
+        "You have been in close contact with someone with TB and have symptoms"
+      ],
+      "warning_signs": [
+        "Coughing up blood - seek urgent care",
+        "Severe breathlessness or chest pain"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Tuberculosis - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Tuberculosis (TB)",
+          "url": "https://www.nhs.uk/conditions/tuberculosis-tb/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Tuberculosis",
+          "url": "https://medlineplus.gov/tuberculosis.html"
+        }
+      ]
+    },
+    {
+      "label": "Typhoid",
+      "name": "Typhoid Fever",
+      "description": "A bacterial infection caused by Salmonella Typhi, spread through contaminated food and water. It needs antibiotic treatment and can be serious if untreated.",
+      "common_symptoms": [
+        "Prolonged high fever",
+        "Headache",
+        "Tiredness and weakness",
+        "Abdominal pain",
+        "Constipation or diarrhoea",
+        "Rash of rose-coloured spots in some people"
+      ],
+      "self_care": [
+        "Drink safe water and eat food that is thoroughly cooked and hot",
+        "Wash hands thoroughly, especially before eating",
+        "Consider vaccination before travelling to high-risk areas"
+      ],
+      "when_to_seek_care": [
+        "High fever during or after travel to an area where typhoid is common"
+      ],
+      "warning_signs": [
+        "Severe abdominal pain, vomiting blood or blood in stools - seek emergency care",
+        "Confusion or extreme drowsiness"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Typhoid - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Typhoid fever",
+          "url": "https://www.nhs.uk/conditions/typhoid-fever/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Typhoid fever",
+          "url": "https://medlineplus.gov/ency/article/001332.htm"
+        }
+      ]
+    },
+    {
+      "label": "Urinary tract infection",
+      "name": "Urinary Tract Infection (UTI)",
+      "description": "An infection of any part of the urinary system - the bladder, urethra or kidneys - usually caused by bacteria. UTIs are common, particularly in women.",
+      "common_symptoms": [
+        "Pain or burning when urinating",
+        "Needing to urinate more often or urgently",
+        "Cloudy, dark or strong-smelling urine",
+        "Lower tummy (abdominal) pain",
+        "Blood in the urine"
+      ],
+      "self_care": [
+        "Drink plenty of water",
+        "Rest; a pharmacist can advise on pain relief and assess whether treatment is needed"
+      ],
+      "when_to_seek_care": [
+        "Symptoms of a UTI in men, children, pregnant women or after surgery",
+        "Symptoms do not improve or keep coming back"
+      ],
+      "warning_signs": [
+        "Pain in the side or back with high fever and shivering (possible kidney infection) - seek urgent care",
+        "Confusion or feeling very unwell"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Urinary tract infections (UTIs)",
+          "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Urinary Tract Infections",
+          "url": "https://medlineplus.gov/urinarytractinfections.html"
+        }
+      ]
+    },
+    {
+      "label": "Varicose veins",
+      "name": "Varicose Veins",
+      "description": "Swollen and enlarged veins, usually blue or dark purple, most often in the legs. They are common and often not serious.",
+      "common_symptoms": [
+        "Twisted, bulging veins in the legs",
+        "Aching, heavy or uncomfortable legs",
+        "Swollen feet and ankles",
+        "Skin changes such as itching, colour changes or dry, scaly skin",
+        "Itching over the veins"
+      ],
+      "self_care": [
+        "Avoid standing or sitting still for long periods and move around regularly",
+        "Exercise regularly and maintain a healthy weight",
+        "Raise your legs when resting"
+      ],
+      "when_to_seek_care": [
+        "Varicose veins are painful or causing discomfort",
+        "The skin over the veins changes colour or becomes itchy and inflamed"
+      ],
+      "warning_signs": [
+        "A vein that bleeds - seek urgent care",
+        "Painful, red, warm swelling of the leg (possible blood clot) - seek urgent care",
+        "Sudden breathlessness or chest pain - call emergency services"
+      ],
+      "references": [
+        {
+          "publisher": "NHS",
+          "title": "Varicose veins",
+          "url": "https://www.nhs.uk/conditions/varicose-veins/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Varicose Veins",
+          "url": "https://medlineplus.gov/varicoseveins.html"
+        }
+      ]
+    },
+    {
+      "label": "hepatitis A",
+      "name": "Hepatitis A",
+      "description": "A liver infection caused by the hepatitis A virus, spread mainly through contaminated food or water or close contact with an infected person. It usually clears up on its own and does not become long-term. A vaccine is available.",
+      "common_symptoms": [
+        "Fever and tiredness",
+        "Loss of appetite",
+        "Nausea and vomiting",
+        "Abdominal pain",
+        "Dark urine",
+        "Yellowing of the skin and eyes (jaundice)"
+      ],
+      "self_care": [
+        "Rest, drink plenty of fluids and avoid alcohol",
+        "Wash hands thoroughly after using the toilet and before preparing food",
+        "Get vaccinated before travelling to high-risk areas"
+      ],
+      "when_to_seek_care": [
+        "You have symptoms of hepatitis",
+        "You have been in close contact with someone with hepatitis A"
+      ],
+      "warning_signs": [
+        "Confusion, drowsiness or severe jaundice - seek urgent care",
+        "Unable to keep fluids down"
+      ],
+      "references": [
+        {
+          "publisher": "WHO",
+          "title": "Hepatitis A - fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
+        },
+        {
+          "publisher": "NHS",
+          "title": "Hepatitis A",
+          "url": "https://www.nhs.uk/conditions/hepatitis-a/"
+        },
+        {
+          "publisher": "MedlinePlus",
+          "title": "Hepatitis A",
+          "url": "https://medlineplus.gov/hepatitisa.html"
+        }
+      ]
+    }
+  ]
+}

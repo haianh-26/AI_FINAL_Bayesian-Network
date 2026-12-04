@@ -1,0 +1,228 @@
+{
+ "predictions": [
+  {
+   "rank": 1,
+   "disease": "Common Cold",
+   "name": "Common Cold",
+   "probability": 0.9415497783987881,
+   "symptom_likelihoods": [
+    {
+     "id": "high_fever",
+     "label": "High fever",
+     "probability_given_disease": 0.9426229508196722
+    },
+    {
+     "id": "headache",
+     "label": "Headache",
+     "probability_given_disease": 0.9426229508196722
+    },
+    {
+     "id": "cough",
+     "label": "Cough",
+     "probability_given_disease": 0.9426229508196722
+    }
+   ],
+   "info": {
+    "label": "Common Cold",
+    "slug": "common-cold",
+    "name": "Common Cold",
+    "info_available": true,
+    "description": "A mild viral infection of the nose, throat and sinuses. It usually gets better on its own within about 1 to 2 weeks.",
+    "common_symptoms": [
+     "Blocked or runny nose",
+     "Sore throat",
+     "Sneezing",
+     "Cough",
+     "Headache, muscle aches and mild fever"
+    ],
+    "self_care": [
+     "Rest and sleep",
+     "Drink plenty of fluids",
+     "Wash hands often and use tissues to stop the spread",
+     "A pharmacist can advise on remedies to ease symptoms"
+    ],
+    "when_to_seek_care": [
+     "Symptoms last more than 3 weeks or suddenly get worse",
+     "You have a long-term condition or weakened immune system"
+    ],
+    "warning_signs": [
+     "Breathing difficulties or chest pain - seek urgent care",
+     "High fever with a stiff neck, rash or confusion"
+    ],
+    "references": [
+     {
+      "publisher": "NHS",
+      "title": "Common cold",
+      "url": "https://www.nhs.uk/conditions/common-cold/"
+     },
+     {
+      "publisher": "MedlinePlus",
+      "title": "Common Cold",
+      "url": "https://medlineplus.gov/commoncold.html"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "disease": "Dengue",
+   "name": "Dengue",
+   "probability": 0.008614557518809329,
+   "symptom_likelihoods": [
+    {
+     "id": "headache",
+     "label": "Headache",
+     "probability_given_disease": 0.9918032786885246
+    },
+    {
+     "id": "high_fever",
+     "label": "High fever",
+     "probability_given_disease": 0.9426229508196722
+    },
+    {
+     "id": "cough",
+     "label": "Cough",
+     "probability_given_disease": 0.00819672131147541
+    }
+   ],
+   "info": {
+    "label": "Dengue",
+    "slug": "dengue",
+    "name": "Dengue",
+    "info_available": true,
+    "description": "A viral infection spread by Aedes mosquitoes, common in tropical and subtropical regions. Most cases are mild, but some develop severe dengue, which can be life-threatening.",
+    "common_symptoms": [
+     "High fever",
+     "Severe headache and pain behind the eyes",
+     "Muscle and joint pain",
+     "Nausea and vomiting",
+     "Skin rash"
+    ],
+    "self_care": [
+     "Rest and drink plenty of fluids",
+     "Prevent mosquito bites with repellent, long clothing and nets",
+     "Avoid medicines such as aspirin or ibuprofen unless advised by a doctor, as they can increase bleeding risk; paracetamol is commonly advised for fever"
+    ],
+    "when_to_seek_care": [
+     "Fever during or after travel to an area where dengue occurs",
+     "Symptoms of dengue in an infant, older person or someone with other illnesses"
+    ],
+    "warning_signs": [
+     "Severe abdominal pain or persistent vomiting - seek emergency care",
+     "Bleeding gums or nose, blood in vomit or stools",
+     "Rapid breathing, restlessness or extreme tiredness"
+    ],
+    "references": [
+     {
+      "publisher": "WHO",
+      "title": "Dengue and severe dengue - fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+     },
+     {
+      "publisher": "NHS",
+      "title": "Dengue",
+      "url": "https://www.nhs.uk/conditions/dengue/"
+     },
+     {
+      "publisher": "MedlinePlus",
+      "title": "Dengue",
+      "url": "https://medlineplus.gov/dengue.html"
+     }
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "disease": "Typhoid",
+   "name": "Typhoid Fever",
+   "probability": 0.008614557518809329,
+   "symptom_likelihoods": [
+    {
+     "id": "high_fever",
+     "label": "High fever",
+     "probability_given_disease": 0.9918032786885246
+    },
+    {
+     "id": "headache",
+     "label": "Headache",
+     "probability_given_disease": 0.9426229508196722
+    },
+    {
+     "id": "cough",
+     "label": "Cough",
+     "probability_given_disease": 0.00819672131147541
+    }
+   ],
+   "info": {
+    "label": "Typhoid",
+    "slug": "typhoid",
+    "name": "Typhoid Fever",
+    "info_available": true,
+    "description": "A bacterial infection caused by Salmonella Typhi, spread through contaminated food and water. It needs antibiotic treatment and can be serious if untreated.",
+    "common_symptoms": [
+     "Prolonged high fever",
+     "Headache",
+     "Tiredness and weakness",
+     "Abdominal pain",
+     "Constipation or diarrhoea",
+     "Rash of rose-coloured spots in some people"
+    ],
+    "self_care": [
+     "Drink safe water and eat food that is thoroughly cooked and hot",
+     "Wash hands thoroughly, especially before eating",
+     "Consider vaccination before travelling to high-risk areas"
+    ],
+    "when_to_seek_care": [
+     "High fever during or after travel to an area where typhoid is common"
+    ],
+    "warning_signs": [
+     "Severe abdominal pain, vomiting blood or blood in stools - seek emergency care",
+     "Confusion or extreme drowsiness"
+    ],
+    "references": [
+     {
+      "publisher": "WHO",
+      "title": "Typhoid - fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/typhoid"
+     },
+     {
+      "publisher": "NHS",
+      "title": "Typhoid fever",
+      "url": "https://www.nhs.uk/conditions/typhoid-fever/"
+     },
+     {
+      "publisher": "MedlinePlus",
+      "title": "Typhoid fever",
+      "url": "https://medlineplus.gov/ency/article/001332.htm"
+     }
+    ]
+   }
+  }
+ ],
+ "selected_symptoms": [
+  {
+   "id": "high_fever",
+   "label": "High fever"
+  },
+  {
+   "id": "headache",
+   "label": "Headache"
+  },
+  {
+   "id": "cough",
+   "label": "Cough"
+  }
+ ],
+ "probability_sum_check": 1.0,
+ "evidence_semantics": "Selected symptoms are treated as PRESENT evidence. Symptoms you did not select are treated as UNKNOWN (not absent) and are marginalised out by Variable Elimination.",
+ "model": {
+  "name": "HealthCheck Disease Bayesian Network",
+  "version": "1.0.0",
+  "structure": "Naive Bayes-structured Bayesian Network (Disease -> every symptom)",
+  "inference": "pgmpy VariableElimination",
+  "n_symptoms": 131,
+  "n_diseases": 41
+ },
+ "disclaimer": "HealthCheck is an academic project. Its results are statistical estimates learned from a public training dataset and are NOT a medical diagnosis. Do not use them to make decisions about your health. If you are unwell, contact a qualified health professional; in an emergency, call your local emergency number.",
+ "full_distribution": null
+}
